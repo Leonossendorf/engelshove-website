@@ -10,14 +10,6 @@ Presse
 
 Architekturmagazine, Jahrbücher, Kalender und Fernsehen. Jeder Eintrag führt zum Original: zum Bericht, zum Film oder zu den Seiten als Scan.
 
-Neu · Dezember 2026
-
-## Sechs von sieben.
-
-Der Jahreskalender 2027 von Rehau zeigt sieben Häuser mit Rehau-Fenstern. Sechs davon sind von uns, darunter das Lamellenhaus und das Haus am Schwimmteich.
-
-[Zum Lamellenhaus](https://www.engelshove.de/projekt-lamellen.html)[Zum Haus am Schwimmteich](https://www.engelshove.de/projekte.html#p-bentheim)
-
 Neu · November 2026
 
 ## Auf dem Titel.
@@ -25,6 +17,14 @@ Neu · November 2026
 Cube Magazin Düsseldorf 04|26, erschienen am 3. November 2026. Auf dem Titel: eines unserer Häuser. Im Heft der Bericht „Mit der Umgebung im Dialog“, Seite 6 bis 10.
 
 [Heft blättern](https://www.cube-magazin.de/magazin-duesseldorf/#flipbook-duesseldorf/1/)[Heft als PDF](https://www.cube-magazin.de/wp-content/uploads/2026/11/D_0426.pdf)
+
+Neu · Dezember 2026
+
+## Sechs von sieben.
+
+Der Jahreskalender 2027 von Rehau zeigt sieben Häuser mit Rehau-Fenstern. Sechs davon sind von uns, darunter das Lamellenhaus und das Haus am Schwimmteich.
+
+[Zum Lamellenhaus](https://www.engelshove.de/projekt-lamellen.html)[Zum Haus am Schwimmteich](https://www.engelshove.de/projekte.html#p-bentheim)
 
 [8 Seiten](https://www.engelshove.de/img/pg/2019-02-vreden-sichtachsen-1.webp)
 
