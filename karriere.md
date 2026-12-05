@@ -94,65 +94,7 @@ Wer bei uns arbeitet
 
 ## 28 Leute, ein Haus.
 
-Architektinnen, Bauingenieure, Bauleiter, Bauzeichner, Poliere, Maurer. Scrollen Sie durchs Team, das Formular bleibt an Ihrer Seite.
-
-**Jochen Engelshove** Dipl.-Bauingenieur, GeschäftsführerGeschäftsführung
-
-**Anja Engelshove** Dipl.-Ing. Architektin, GeschäftsführerinGeschäftsführung
-
-**Dirk Hesping** Dipl.-BauingenieurBüro und Planung
-
-**Jessica Lürwer** Architektin M.A. (arch.)Büro und Planung
-
-**Guido Flothmann** BürokaufmannBüro und Planung
-
-**Britta Flothmann** Bürokauffrau / SteuerfachgehilfinBüro und Planung
-
-**Sara Zecca** BüromanagementBüro und Planung
-
-**Yamen Haji Yousef** Bauzeichner / Interior DesignerBüro und Planung
-
-**Amèlie Boddin** M. Sc. Architektur & StädtebauBüro und Planung
-
-**Michael Krause** Dipl.-Bauingenieur / BauleiterBüro und Planung
-
-**Jannis Engelshove** B. Eng. Bauingenieurwesen / BauleiterBüro und Planung
-
-**Leonie Wältring** Architektin M.A. (arch.)Büro und Planung
-
-**Sophie Maaßen** WerkstudentinBüro und Planung
-
-**Armela Durda** angehende BauzeichnerinBüro und Planung
-
-**Marlene Beckmann** angehende BauzeichnerinBüro und Planung
-
-**Franz Schemann** Polier / MaurermeisterBaustelle
-
-**Thomas Schemann** Polier / MaurerBaustelle
-
-**Martin Wiggers** MaurerBaustelle
-
-**Sebastian Modosch** MaurerBaustelle
-
-**Daniel Fittkau** MaurerBaustelle
-
-**André König** MaurerBaustelle
-
-**Andreas Puls** MaurerBaustelle
-
-**Pierre Modosch** MaurerBaustelle
-
-**Lorenz Engelshove** angehender MaurerBaustelle
-
-**Florian Griestop** angehender MaurerBaustelle
-
-**Lucas Dienewald** Werkstudent Bauingenieurwesen / MaurerBaustelle
-
-**Josef Engelshove** MaurerBaustelle
-
-**Schota Achaladze** MaurerBaustelle
-
-**Anton** BürohundBaustelle
+Architektinnen, Bauingenieure, Bauleiter, Konstrukteure, Poliere, Maurer. Tippen Sie auf eine Person für den Steckbrief, das Formular bleibt an Ihrer Seite.
 
 Bewerbung in zwei Minuten
 

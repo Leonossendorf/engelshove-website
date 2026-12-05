@@ -26,15 +26,8 @@
   }
 
   // Team
-  var tu = document.getElementById("tu-dialog");
-  if (tu) {
-    var tb = tu.querySelector(".tu-d-bild"), tp = tu.querySelector(".plan"), th = tu.querySelector("h3"), tr = tu.querySelector(".tu-d-rolle");
-    alle(document, ".tu-p").forEach(function (b) {
-      b.addEventListener("click", function () {
-        tb.innerHTML = b.dataset.bild ? '<img src="' + b.dataset.bild + '" alt="">' : '<span class="tu-leer"></span>';
-        tp.textContent = b.dataset.bereich; th.textContent = b.dataset.name; tr.textContent = b.dataset.rolle; oeffnen(tu);
-      });
-    });
+  // Klick auf eine Person: js/steckbrief.js (der Dialog steht dort hinter diesem Skript)
+  if (document.querySelector(".tu-grid")) {
     // Gesichter erscheinen nacheinander
     if ("IntersectionObserver" in window) {
       var io = new IntersectionObserver(function (e) { e.forEach(function (y) { if (y.isIntersecting) { y.target.classList.add("da"); io.unobserve(y.target); } }); }, { rootMargin: "0px 0px -8% 0px" });

@@ -61,7 +61,7 @@ Dasselbe Grundstück, von oben gesehen. Vom Vorher zum Nachher, auch im Bestand.
 
 ## 28 im Team.
 
-Architektinnen, Bauingenieure, Bauleiter, Bauzeichner, Poliere, Maurer. Und Anton, der Bürohund. Tippen Sie auf ein Gesicht.
+Architektinnen, Bauingenieure, Bauleiter, Konstrukteure, Poliere, Maurer. Und Anton, der Bürohund. Tippen Sie auf ein Gesicht für den Steckbrief.
 
 [Wir suchen Verstärkung: jetzt bewerben](https://www.engelshove.de/karriere.html#bewerbung)
 
