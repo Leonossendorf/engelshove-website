@@ -96,6 +96,36 @@ Wer bei uns arbeitet
 
 Architektinnen, Bauingenieure, Bauleiter, Konstrukteure, Poliere, Maurer. Tippen Sie auf eine Person für den Steckbrief, das Formular bleibt an Ihrer Seite.
 
+- **Jochen Engelshove** Dipl.-Bauingenieur, GeschäftsführerGeschäftsführung
+- **Anja Engelshove** Dipl.-Ing. Architektin, GeschäftsführerinGeschäftsführung
+- **Dirk Hesping** Dipl.-BauingenieurArchitektur und Planung
+- **Jessica Lürwer** Architektin, Master of ArtsArchitektur und Planung
+- **Amélie Boddin** M. Sc. Architektur & StädtebauArchitektur und Planung
+- **Leonie Wältring** Architektin, Master of ArtsArchitektur und Planung
+- **Yamen Haji Yousef** Bautechnischer Konstrukteur, Interior DesignerArchitektur und Planung
+- **Sophie Maaßen** Bautechnische Konstrukteurin, WerkstudentinArchitektur und Planung
+- **Armela Durda** angehende Bautechnische KonstrukteurinAusbildung
+- **Marlene Beckmann** angehende Bautechnische KonstrukteurinAusbildung
+- **Guido Flothmann** BürokaufmannBüro und Verwaltung
+- **Britta Flothmann** Bürokauffrau, SteuerfachgehilfinBüro und Verwaltung
+- **Sara Zecca** Sekretariat und BüromanagementBüro und Verwaltung
+- **Michael Krause** Dipl.-Bauingenieur, BauleiterBauleitung
+- **Jannis Engelshove** B. Eng. Bauingenieur, BauleiterBauleitung
+- **Franz Schemann** Polier und MaurermeisterPoliere
+- **Thomas Schemann** Polier und MaurerPoliere
+- **Martin Wiggers** MaurerBaustelle
+- **Andree König** MaurerBaustelle
+- **Sebastian Modosch** MaurerBaustelle
+- **Daniel Fittkau** MaurerBaustelle
+- **Andreas Puls** MaurerBaustelle
+- **Schota Achaladze** MaurerBaustelle
+- **Pierre Modosch** MaurerBaustelle
+- **Josef Engelshove** MaurerBaustelle
+- **Lorenz Engelshove** angehender MaurerBaustelle
+- **Florian Griestop** angehender MaurerBaustelle
+- **Lucas Dienewald** Duales Studium Bauingenieurwesen, Auszubildender MaurerBaustelle
+- **Anton** BürohundTeam
+
 Bewerbung in zwei Minuten
 
 ## Kurz und vom Handy aus.

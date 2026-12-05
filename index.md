@@ -65,6 +65,36 @@ Architektinnen, Bauingenieure, Bauleiter, Konstrukteure, Poliere, Maurer. Und An
 
 [Wir suchen Verstärkung: jetzt bewerben](https://www.engelshove.de/karriere.html#bewerbung)
 
+- **Jochen Engelshove** Dipl.-Bauingenieur, Geschäftsführer
+- **Anja Engelshove** Dipl.-Ing. Architektin, Geschäftsführerin
+- **Dirk Hesping** Dipl.-Bauingenieur
+- **Jessica Lürwer** Architektin, Master of Arts
+- **Amélie Boddin** M. Sc. Architektur & Städtebau
+- **Leonie Wältring** Architektin, Master of Arts
+- **Yamen Haji Yousef** Bautechnischer Konstrukteur, Interior Designer
+- **Sophie Maaßen** Bautechnische Konstrukteurin, Werkstudentin
+- **Armela Durda** angehende Bautechnische Konstrukteurin
+- **Marlene Beckmann** angehende Bautechnische Konstrukteurin
+- **Guido Flothmann** Bürokaufmann
+- **Britta Flothmann** Bürokauffrau, Steuerfachgehilfin
+- **Sara Zecca** Sekretariat und Büromanagement
+- **Michael Krause** Dipl.-Bauingenieur, Bauleiter
+- **Jannis Engelshove** B. Eng. Bauingenieur, Bauleiter
+- **Franz Schemann** Polier und Maurermeister
+- **Thomas Schemann** Polier und Maurer
+- **Martin Wiggers** Maurer
+- **Andree König** Maurer
+- **Sebastian Modosch** Maurer
+- **Daniel Fittkau** Maurer
+- **Andreas Puls** Maurer
+- **Schota Achaladze** Maurer
+- **Pierre Modosch** Maurer
+- **Josef Engelshove** Maurer
+- **Lorenz Engelshove** angehender Maurer
+- **Florian Griestop** angehender Maurer
+- **Lucas Dienewald** Duales Studium Bauingenieurwesen, Auszubildender Maurer
+- **Anton** Bürohund
+
 ## Darüber wurde berichtet.
 
 [ **Frisch aus dem Druck.** Die neue Cube Düsseldorf ist am 3. November erschienen. Auf dem Titel: eines unserer Häuser. Von vielen Berichten der aktuellste, deshalb steht er hier vorn.Heft öffnen ](https://www.cube-magazin.de/magazin-duesseldorf/#flipbook-duesseldorf/1/)
