@@ -5,6 +5,9 @@
 .pr-held{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,90px);align-items:center;padding:clamp(30px,5vw,70px) 0;border-top:1px solid var(--haar)}
 .pr-held-2{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
 .pr-held-2 .pr-scans{order:2}
+.pr-held-2>.pr-held-bild{order:2}
+.pr-held-quer{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.pr-held-quer .pr-held-bild{max-width:none;width:100%;cursor:zoom-in}
 .pr-held-bild{display:block;max-width:520px;justify-self:center;box-shadow:0 30px 80px rgba(227,178,122,.16);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .pr-held-bild:hover{transform:translateY(-6px) rotate(-.6deg)}
 .pr-marke{color:var(--licht);font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 16px}
@@ -37,4 +40,4 @@
 .pr-links{display:flex;flex-wrap:wrap;gap:6px 22px}
 .pr-link{color:var(--licht);text-underline-offset:5px}
 .pr-karte:target h3{color:var(--licht)}
-@media (max-width:860px){.pr-held,.pr-held-2{grid-template-columns:1fr}.pr-held-2 .pr-scans{order:0}.pr-held-bild{max-width:340px}.pr-gross{grid-template-columns:1fr}.pr-gross .pr-reihe{grid-template-columns:repeat(4,1fr)}.pr-karte .pr-wort,.pr-karte .pr-foto{aspect-ratio:16/9}}
+@media (max-width:860px){.pr-held,.pr-held-2{grid-template-columns:1fr}.pr-held-2 .pr-scans,.pr-held-2>.pr-held-bild{order:0}.pr-held-quer .pr-held-bild{max-width:none}.pr-held-bild{max-width:340px}.pr-gross{grid-template-columns:1fr}.pr-gross .pr-reihe{grid-template-columns:repeat(4,1fr)}.pr-karte .pr-wort,.pr-karte .pr-foto{aspect-ratio:16/9}}

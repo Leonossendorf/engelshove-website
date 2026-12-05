@@ -1,6 +1,6 @@
 # Presse und Filme – Engelshove Bau, Neuenkirchen
 
-> Berichte über Engelshove Bau: Cube Magazin, Domus, stylus, Schüco, Wienerberger, Rehau-Film und RTL2 Die Bauretter. Mit Links zum Original und Scans.
+> Berichte über Engelshove Bau: Rehau-Jahreskalender 2027, Cube Magazin, Domus, stylus, Schüco, Wienerberger und RTL2 Die Bauretter. Mit Links zum Original und Scans.
 
 Quelle: https://www.engelshove.de/presse.html
 
@@ -9,6 +9,14 @@ Presse
 # Darüber wurde berichtet.
 
 Architekturmagazine, Jahrbücher, Kalender und Fernsehen. Jeder Eintrag führt zum Original: zum Bericht, zum Film oder zu den Seiten als Scan.
+
+Neu · Dezember 2026
+
+## Sechs von sieben.
+
+Der Jahreskalender 2027 von Rehau zeigt sieben Häuser mit Rehau-Fenstern. Sechs davon sind von uns, darunter das Lamellenhaus und das Haus am Schwimmteich.
+
+[Zum Lamellenhaus](https://www.engelshove.de/projekt-lamellen.html)[Zum Haus am Schwimmteich](https://www.engelshove.de/projekte.html#p-bentheim)
 
 Neu · November 2026
 
