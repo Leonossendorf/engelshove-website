@@ -18,13 +18,15 @@ Cube Magazin Düsseldorf 04|26, erschienen am 3. November 2026. Auf dem Titel: e
 
 [Heft blättern](https://www.cube-magazin.de/magazin-duesseldorf/#flipbook-duesseldorf/1/)[Heft als PDF](https://www.cube-magazin.de/wp-content/uploads/2026/11/D_0426.pdf)
 
+[Lamellenhaus](https://www.engelshove.de/projekt-lamellen.html) [Haus am Schwimmteich](https://www.engelshove.de/projekte.html#p-bentheim) [Haus in Steinfurt](https://www.engelshove.de/projekte.html#p-steinfurt) [Oer-Erkenschwick](https://www.engelshove.de/projekte.html#p-erkenschwick)
+
 Neu · Dezember 2026
 
 ## Sechs von sieben.
 
-Der Jahreskalender 2027 von Rehau zeigt sieben Häuser mit Rehau-Fenstern. Sechs davon sind von uns, darunter das Lamellenhaus und das Haus am Schwimmteich.
+Der Jahreskalender 2027 von Rehau zeigt sieben Gebäude mit Rehau-Fenstern. Sechs davon sind von uns, unter anderem das Lamellenhaus, das Haus am Schwimmteich, das Haus in Steinfurt und das Wohn- und Geschäftshaus in Oer-Erkenschwick.
 
-[Zum Lamellenhaus](https://www.engelshove.de/projekt-lamellen.html)[Zum Haus am Schwimmteich](https://www.engelshove.de/projekte.html#p-bentheim)
+[Den Kalender ansehen](https://www.engelshove.de/img/k/rehau-kalender-2027-900.webp)Rehau über unsere Häuser
 
 [8 Seiten](https://www.engelshove.de/img/pg/2019-02-vreden-sichtachsen-1.webp)
 
@@ -279,6 +281,12 @@ Umbau Friseur Nolte in Rheine, mit Interview.
 [Film ansehen](https://www.youtube.com/watch?v=0UCf6fsBvzU)
 
 ## Online
+
+### Rehau Referenzen
+
+Acht Berichte von Rehau über Gebäude von uns, mit Fotos und Angaben zu Fenstern und Bauweise.
+
+[Steinfurt](https://window.rehau.com/de-de/moderne-architektur-mit-fliessenden-uebergaengen)[Oer-Erkenschwick](https://window.rehau.com/de-de/architektur-mit-verantwortung)[Blick ins Grüne](https://window.rehau.com/de-de/einfamilienhaus-mit-freiem-blick-ins-gruene)[Haus mit Innenhof](https://window.rehau.com/de-de/lichtdurchflutetes-einfamilienhaus-mit-innenhof)[Materialmix](https://window.rehau.com/de-de/einfamilienhaus-materialmix)[Modernes Einfamilienhaus](https://window.rehau.com/de-de/modernes-einfamilienhaus)[Architektur trifft Natur](https://window.rehau.com/de-de/modernes-wohnen-mit-blick-ins-gruene-architektur-trifft-natur)[Mehrfamilienhaus](https://window.rehau.com/de-de/nachhaltiges-mehrfamilienhaus-mit-langlebigen-materialien)
 
 2018
 
