@@ -60,7 +60,10 @@
   }
 
   // Große Ansicht für Fotos und Scans
+  // Handy (05.12.2026, Leon): wischen nach links/rechts blättert, nach unten schließt; Tippen links/rechts blättert,
+  // Tippen daneben schließt NICHT (nur „Schließen“); große Knöpfe unten; ein einzelnes Bild ohne Zurück/Weiter.
   var lb = null, lbListe = [], lbNr = 0;
+  var grob = window.matchMedia && matchMedia("(pointer: coarse)").matches;
   var lbZeige = function (n) {
     lbNr = (n + lbListe.length) % lbListe.length;
     lb.querySelector("img").src = lbListe[lbNr].href;
@@ -75,20 +78,61 @@
     // Gruppe: eine Fotostrecke oder die Bilder eines Projekts (data-lbg, dort liegen die weiteren Bilder unsichtbar bereit)
     var gruppe = a.closest("[data-lbg], .p-fotos, .g-grid, .scans"), frei = gruppe && gruppe.hasAttribute("data-lbg");
     lbListe = Array.prototype.slice.call((gruppe || document).querySelectorAll("a[data-lb]")).filter(function (x) { return frei || x.offsetParent !== null; });
-    lb = document.createElement("div"); lb.className = "lb";
-    lb.innerHTML = '<img alt=""><span class="lb-t"></span><button type="button" class="lb-zu">Schließen</button><button type="button" class="lb-z">Zurück</button><button type="button" class="lb-v">Weiter</button>';
+    if (lbListe.indexOf(a) < 0) lbListe = [a];
+    lb = document.createElement("div"); lb.className = "lb" + (lbListe.length < 2 ? " lb-eins" : "") + (grob ? " lb-touch" : "");
+    lb.setAttribute("role", "dialog"); lb.setAttribute("aria-label", "Bild groß");
+    lb.innerHTML = '<img alt=""><span class="lb-t"></span><button type="button" class="lb-zu">Schließen</button><button type="button" class="lb-z" aria-label="Vorheriges Bild"><i aria-hidden="true">‹</i> Zurück</button><button type="button" class="lb-v" aria-label="Nächstes Bild">Weiter <i aria-hidden="true">›</i></button>' + (grob && lbListe.length > 1 ? '<span class="lb-tipp" aria-hidden="true">Wischen zum Blättern</span>' : "");
     document.body.appendChild(lb); document.documentElement.style.overflow = "hidden";
     lbZeige(lbListe.indexOf(a));
     lb.addEventListener("click", function (x) {
-      if (x.target.classList.contains("lb-v")) lbZeige(lbNr + 1);
-      else if (x.target.classList.contains("lb-z")) lbZeige(lbNr - 1);
+      var k = x.target.closest ? x.target.closest("button") : null;
+      if (k && k.classList.contains("lb-v")) lbZeige(lbNr + 1);
+      else if (k && k.classList.contains("lb-z")) lbZeige(lbNr - 1);
+      else if (k && k.classList.contains("lb-zu")) lbZu();
+      else if (grob) {
+        // Handy: linkes Drittel zurück, rechtes Drittel weiter, Mitte tut nichts
+        if (lbListe.length > 1 && x.clientX < innerWidth * 0.34) lbZeige(lbNr - 1);
+        else if (lbListe.length > 1 && x.clientX > innerWidth * 0.66) lbZeige(lbNr + 1);
+      }
       else lbZu();
     });
+    var sx = null, sy = 0;
+    lb.addEventListener("touchstart", function (t) { if (t.touches.length !== 1) { sx = null; return; } sx = t.touches[0].clientX; sy = t.touches[0].clientY; }, { passive: true });
+    lb.addEventListener("touchend", function (t) {
+      if (sx === null) return;
+      var p = t.changedTouches[0], dx = p.clientX - sx, dy = p.clientY - sy; sx = null;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) { t.preventDefault(); if (lbListe.length > 1) lbZeige(lbNr + (dx < 0 ? 1 : -1)); }
+      else if (dy > 110 && dy > Math.abs(dx) * 1.5) { t.preventDefault(); lbZu(); }
+    }, { passive: false });
   });
   document.addEventListener("keydown", function (e) {
     if (!lb) return;
     if (e.key === "Escape") lbZu(); else if (e.key === "ArrowRight") lbZeige(lbNr + 1); else if (e.key === "ArrowLeft") lbZeige(lbNr - 1);
   });
+
+  // Sprung zu einem Eintrag (#p-bentheim usw.): mittig zeigen. Die Seite ändert beim Laden noch ihre Höhe,
+  // deshalb wird bis zu drei Sekunden nachgeführt, solange man nicht selbst scrollt.
+  var mitteZeigen = function () {
+    var id = decodeURIComponent(location.hash.slice(1));
+    if (!id || id.indexOf("=") > -1) return;
+    var el = document.getElementById(id);
+    if (!el || !el.matches(".karte, .pr-karte, .pr-held, [data-mitte]")) return;
+    var aus = false, stopp = function () { aus = true; };
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (ev) { window.addEventListener(ev, stopp, { once: true, passive: true }); });
+    var setzen = function () {
+      if (aus) return;
+      var kopf = document.querySelector(".top"), k = kopf ? Math.max(0, kopf.getBoundingClientRect().bottom) : 0;
+      var r = el.getBoundingClientRect(), platz = innerHeight - k;
+      var y = scrollY + r.top - k - Math.max(12, (platz - r.height) / 2);
+      window.scrollTo(0, Math.max(0, Math.round(y)));
+    };
+    setzen(); requestAnimationFrame(setzen);
+    [250, 700, 1400, 2200, 3000].forEach(function (ms) { setTimeout(setzen, ms); });
+    window.addEventListener("load", setzen, { once: true });
+    setTimeout(stopp, 3100);
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mitteZeigen); else mitteZeigen();
+  window.addEventListener("hashchange", mitteZeigen);
 
   // Projektfilter
   var filter = document.querySelector("[data-filter]");
