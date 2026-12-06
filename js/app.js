@@ -62,6 +62,7 @@
   // Große Ansicht für Fotos und Scans
   // Handy (05.12.2026, Leon): wischen nach links/rechts blättert, nach unten schließt; Tippen links/rechts blättert,
   // Tippen daneben schließt NICHT (nur „Schließen“); große Knöpfe unten; ein einzelnes Bild ohne Zurück/Weiter.
+  // Rechner (07.12.): Zurück/Weiter als hohe Flächen links und rechts, Klick daneben schließt ebenfalls nicht.
   var lb = null, lbListe = [], lbNr = 0;
   var grob = window.matchMedia && matchMedia("(pointer: coarse)").matches;
   var lbZeige = function (n) {
@@ -89,12 +90,9 @@
       if (k && k.classList.contains("lb-v")) lbZeige(lbNr + 1);
       else if (k && k.classList.contains("lb-z")) lbZeige(lbNr - 1);
       else if (k && k.classList.contains("lb-zu")) lbZu();
-      else if (grob) {
-        // Handy: linkes Drittel zurück, rechtes Drittel weiter, Mitte tut nichts
-        if (lbListe.length > 1 && x.clientX < innerWidth * 0.34) lbZeige(lbNr - 1);
-        else if (lbListe.length > 1 && x.clientX > innerWidth * 0.66) lbZeige(lbNr + 1);
-      }
-      else lbZu();
+      // Klick daneben schließt nie (07.12., Leon): linkes Drittel zurück, rechtes Drittel weiter, Mitte tut nichts
+      else if (lbListe.length > 1 && x.clientX < innerWidth * 0.34) lbZeige(lbNr - 1);
+      else if (lbListe.length > 1 && x.clientX > innerWidth * 0.66) lbZeige(lbNr + 1);
     });
     var sx = null, sy = 0;
     lb.addEventListener("touchstart", function (t) { if (t.touches.length !== 1) { sx = null; return; } sx = t.touches[0].clientX; sy = t.touches[0].clientY; }, { passive: true });

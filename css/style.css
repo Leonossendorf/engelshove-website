@@ -308,6 +308,17 @@ a:hover{text-decoration-color:var(--licht)}
 .lb-t{position:absolute;left:14px;top:14px;max-width:calc(100% - 140px);color:var(--hell-leise);font-size:14px}
 .lb i{font-style:normal;font-size:1.3em;line-height:1}
 .lb-eins .lb-z,.lb-eins .lb-v{display:none}
+/* Rechner: hohe Blätter-Flächen links und rechts, großer Schließen-Knopf (07.12.) */
+@media (min-width:761px) and (pointer:fine){
+.lb img{padding:56px clamp(100px,12vw,190px)}
+.lb-z,.lb-v{top:0;bottom:0;transform:none;width:clamp(100px,12vw,190px);display:flex;align-items:center;justify-content:center;gap:10px;font-size:17px;color:var(--hell-leise)!important;transition:background .2s,color .2s}
+.lb-z{left:0}.lb-v{right:0}
+.lb-z:hover,.lb-v:hover{background:rgba(255,255,255,.07);color:var(--hell)!important}
+.lb-z i,.lb-v i{font-size:46px;font-weight:200;line-height:.7;margin-top:-6px}
+.lb-zu{top:14px;right:14px;z-index:2;min-height:48px;padding:0 22px;border:1px solid rgba(255,255,255,.4)!important;background:#111}
+.lb-zu:hover{background:var(--licht);color:#000!important}
+}
+
 .lb-tipp{display:none}
 @media (max-width:760px),(pointer:coarse){
 .lb{background:#000}
