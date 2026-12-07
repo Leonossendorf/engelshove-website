@@ -38,7 +38,7 @@ Außerdem haben Sie das Recht, unter bestimmten Umständen die Einschränkung de
 
 ### Analyse-Tools und Tools von Drittanbietern
 
-Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbedienste. Ihr Surf-Verhalten wird nicht ausgewertet.
+Diese Website setzt keine Cookies und verwendet keine Werbedienste. Um zu erkennen, welche Inhalte hilfreich sind, messen wir die Nutzung der Website mit zwei Verfahren ohne Cookies. Sie sind in Abschnitt 5 beschrieben; dort können Sie der Messung auch widersprechen.
 
 ## 2. Allgemeine Hinweise und Pflichtinformationen
 
@@ -127,11 +127,11 @@ E-Mail: dsb-extern@service-kh.de
 
 ### Cookies
 
-Diese Website verwendet keine Cookies. Damit eine geänderte Seite ohne Verzögerung angezeigt wird, merkt sich Ihr Browser für die Dauer des Besuchs den zuletzt geladenen Stand der Seite (Sitzungsspeicher des Browsers). Dieser Eintrag enthält keine personenbezogenen Daten, wird nicht an uns übertragen und beim Schließen des Fensters gelöscht (§ 25 Abs. 2 Nr. 2 TDDDG).
+Diese Website verwendet keine Cookies. Damit eine geänderte Seite ohne Verzögerung angezeigt wird, merkt sich Ihr Browser für die Dauer des Besuchs den zuletzt geladenen Stand der Seite (Sitzungsspeicher des Browsers). Dieser Eintrag enthält keine personenbezogenen Daten, wird nicht an uns übertragen und beim Schließen des Fensters gelöscht (§ 25 Abs. 2 Nr. 2 TDDDG). Wenn Sie der Reichweitenmessung widersprechen (Abschnitt 5), legt Ihr Browser diesen Wunsch dauerhaft in seinem Speicher ab, damit er beim nächsten Besuch beachtet wird (§ 25 Abs. 2 Nr. 2 TDDDG).
 
 ### Hosting und Server-Log-Dateien
 
-Diese Website wird bei GitHub Pages bereitgestellt, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Seiten erhebt und speichert der Anbieter automatisch Informationen in so genannten Server-Log-Dateien, die Ihr Browser automatisch übermittelt. Dies sind:
+Diese Website wird bei Cloudflare Pages bereitgestellt, einem Dienst der Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA. Beim Aufruf der Seiten erhebt und speichert der Anbieter automatisch Informationen in so genannten Server-Log-Dateien, die Ihr Browser automatisch übermittelt. Dies sind:
 
 - Browsertyp und Browserversion
 - verwendetes Betriebssystem
@@ -140,7 +140,7 @@ Diese Website wird bei GitHub Pages bereitgestellt, einem Dienst der GitHub, Inc
 - Uhrzeit der Serveranfrage
 - IP-Adresse
 
-Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen. Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und der sicheren Bereitstellung seiner Website. Dabei können Daten in die USA übertragen werden; GitHub, Inc. ist unter dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen: [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen. Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und der sicheren Bereitstellung seiner Website. Dabei können Daten in die USA übertragen werden; Cloudflare, Inc. ist unter dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen: [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/de-de/privacypolicy/).
 
 ### Kontaktformular und Bewerbungsformular
 
@@ -158,9 +158,32 @@ Die Formulardaten werden verschlüsselt übertragen und als E-Mail an info@engel
 
 Wenn Sie uns per E-Mail oder Telefon kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist, im Übrigen auf Grundlage unseres berechtigten Interesses an der Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO).
 
-## 5. Analyse-Tools und Werbung
+## 5. Reichweitenmessung ohne Cookies
 
-Diese Website verwendet keine Analyse-Tools und keine Werbedienste.
+Wir möchten wissen, welche Seiten und Inhalte unseren Besucherinnen und Besuchern helfen und wo die Website verbessert werden muss. Dafür nutzen wir zwei Verfahren. Beide setzen keine Cookies und legen für die Messung nichts auf Ihrem Gerät ab. Werbedienste verwenden wir nicht.
+
+### Eigene Messung
+
+Beim Besuch einer Seite übermittelt Ihr Browser folgende Angaben an einen eigenen Messdienst:
+
+- aufgerufene Seite und die Website, von der Sie gekommen sind (zum Beispiel eine Suchmaschine)
+- Art des Geräts (Computer, Tablet oder Smartphone) und gerundete Fenstergröße
+- wie weit die Seite gelesen wurde und wie lange einzelne Abschnitte sichtbar waren
+- angeklickte Schaltflächen und Links, geöffnete Bildansichten und Steckbriefe
+- ob ein Formular begonnen oder abgeschickt wurde, nie jedoch dessen Inhalt
+- Ladezeiten der Seite und technische Fehlermeldungen
+
+Ihre IP-Adresse wird nicht gespeichert. Aus IP-Adresse, Browserkennung und einem zufälligen Tageswert wird eine anonyme Kennung gebildet, die nur am selben Tag gleich bleibt; der Tageswert wird am Folgetag gelöscht. Ein Wiedererkennen über mehrere Tage oder eine Zuordnung zu Ihrer Person ist damit nicht möglich. Die Messwerte werden nach 400 Tagen gelöscht.
+
+Der Messdienst läuft als Auftragsverarbeitung bei Cloudflare Workers mit einer Datenbank im Gebiet der Europäischen Union (Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der Verbesserung und bedarfsgerechten Gestaltung unserer Website.
+
+### Cloudflare Web Analytics
+
+Zusätzlich nutzen wir Cloudflare Web Analytics, einen Dienst der Cloudflare, Inc. (Anschrift wie oben). Ein kleines Skript von static.cloudflareinsights.com übermittelt die aufgerufene Adresse, die verweisende Website, Browser und Betriebssystem sowie Ladezeiten an Cloudflare. Cloudflare setzt dafür keine Cookies, verwendet nach eigenen Angaben keine Fingerabdruck-Verfahren und speichert die IP-Adresse für diese Auswertung nicht. Dabei können Daten in die USA übertragen werden; Cloudflare, Inc. ist unter dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Weitere Informationen: [Cloudflare Web Analytics](https://www.cloudflare.com/de-de/web-analytics/).
+
+### Widerspruch
+
+Sie können der eigenen Messung auf diesem Gerät jederzeit widersprechen. Ihr Browser merkt sich den Widerspruch, bis Sie ihn hier wieder aufheben oder den Speicher Ihres Browsers löschen. Cloudflare Web Analytics können Sie mit den Datenschutz-Einstellungen Ihres Browsers oder einem Inhaltsblocker unterbinden.
 
 ## 6. Plugins und Tools
 

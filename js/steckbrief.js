@@ -28,5 +28,6 @@
       if (p.e) k += '<a href="mailto:' + esc(p.e) + '">' + esc(p.e) + "</a>";
       info.innerHTML = (p.h ? '<p class="tu-d-hinweis">' + esc(p.h) + "</p>" : "") + liste("Aufgaben", p.a) + liste("Mitglied", p.m) + (k ? '<h4>Kontakt</h4><div class="tu-d-kontakt">' + k + "</div>" : "");
       auf();
+      if (window.lzEreignis) window.lzEreignis('tat', 'Steckbrief', n);
   });
 })();
