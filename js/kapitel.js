@@ -57,7 +57,7 @@
         if (handy.matches) return;
         kopf.style.opacity = 1 - teil(.03, .09, p);
         te.forEach(function (x, i) {
-          var a = s + i * slot, q = strecke(a, a + slot, p), rein = i === 0 ? teil(.02, .09, p) : teil(a, a + slot * .3, p);
+          var a = s + i * slot, q = strecke(a, a + slot, p), rein = i === 0 ? teil(.02, .09, p) : teil(a, a + slot * .46, p);   // .3 war zu hektisch (Leon 08.12.)
           var sicht = p >= a - slot * .2 && p < a + slot * 2.2;
           x.style.visibility = sicht || i === n - 1 ? "visible" : "hidden";
           if (!sicht && i !== n - 1) return;

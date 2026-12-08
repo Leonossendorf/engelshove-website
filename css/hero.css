@@ -66,6 +66,8 @@ html.bewegt{scroll-snap-type:y proximity}
 .k{position:relative;background:#000;color:var(--hell)}
 .k-stage{position:relative;min-height:var(--buehne);overflow:hidden;background:#000}
 .bewegt .k[data-k]{height:calc(var(--l,300vh) * var(--lauf,1) + var(--buehne) * (1 - var(--lauf,1)))}
+/* Eigenes Tempo (Leon 08.12.): Die Jahreszahlen rissen bei .69 zu sehr, die Häuser liefen zu schnell weg. Überall sonst gilt --lauf aus style.css. */
+.k-jahre{--lauf:.8}.k-haeuser{--lauf:1}
 .bewegt .k[data-k] .k-stage{position:sticky;top:var(--leiste);height:var(--buehne)}
 .k img{max-width:none}
 .k-voll{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
