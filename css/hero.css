@@ -30,11 +30,11 @@ body.start .top.fest{background:#000;color:var(--hell)}
 @keyframes wink-pfeil{0%{transform:translateY(-8px) rotate(45deg);opacity:0}35%{opacity:1}100%{transform:translateY(18px) rotate(45deg);opacity:0}}
 
 /* Der Strich, der Stein, das Licht */
-.ablauf.laeuft{height:1000vh}
+.ablauf.laeuft{height:calc(1000vh * var(--lauf,1) + var(--buehne) * (1 - var(--lauf,1)))}
 /* Raststellen: beim Film, beim fertigen Strich, beim Stein, beim Licht und bei Zuhause bleibt das Scrollen hängen; über die Stufen kann man nicht hinwegschwingen */
 html.bewegt{scroll-snap-type:y proximity}
 .rast{display:none}
-.laeuft .rast{display:block;position:absolute;left:0;width:1px;height:1px;top:calc(var(--p) * (1000vh - var(--buehne)) - var(--leiste));scroll-snap-align:start}
+.laeuft .rast{display:block;position:absolute;left:0;width:1px;height:1px;top:calc(var(--p) * (1000vh - var(--buehne)) * var(--lauf,1) - var(--leiste));scroll-snap-align:start}
 .laeuft .rast.fest{scroll-snap-stop:always}
 .szene-rahmen{position:absolute;inset:0;overflow:hidden}
 .szene{position:absolute;left:50%;top:0;width:max(100%,calc(var(--buehne) * 1.5792));aspect-ratio:2560/1621;transform:translateX(-50%);transform-origin:50% 42%}
@@ -65,7 +65,7 @@ html.bewegt{scroll-snap-type:y proximity}
 /* Kapitel: die Bühne bleibt stehen, das Scrollen treibt den Ablauf */
 .k{position:relative;background:#000;color:var(--hell)}
 .k-stage{position:relative;min-height:var(--buehne);overflow:hidden;background:#000}
-.bewegt .k[data-k]{height:var(--l,300vh)}
+.bewegt .k[data-k]{height:calc(var(--l,300vh) * var(--lauf,1) + var(--buehne) * (1 - var(--lauf,1)))}
 .bewegt .k[data-k] .k-stage{position:sticky;top:var(--leiste);height:var(--buehne)}
 .k img{max-width:none}
 .k-voll{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

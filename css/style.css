@@ -8,6 +8,7 @@
   --f1:#121211;--f2:#1b1b19;--f3:#272724;--licht:#e3b27a;
   --leiste:28px;--kopfhoehe:72px;--gutter:clamp(18px,3.4vw,56px);--max:1560px;
   --buehne:calc(100vh - var(--leiste));
+  --lauf:.8; /* Tempo der Scroll-Strecken: 1 = alte Länge, .8 = ein Viertel flotter */
   --schrift-gross:"Archivo",system-ui,sans-serif;--schrift-text:"Public Sans",system-ui,sans-serif;
 }
 @supports (height:100svh){:root{--buehne:calc(100svh - var(--leiste))}}
