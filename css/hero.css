@@ -30,7 +30,8 @@ body.start .top.fest{background:#000;color:var(--hell)}
 @keyframes wink-pfeil{0%{transform:translateY(-8px) rotate(45deg);opacity:0}35%{opacity:1}100%{transform:translateY(18px) rotate(45deg);opacity:0}}
 
 /* Der Strich, der Stein, das Licht */
-.ablauf.laeuft{height:calc(1000vh * var(--lauf,1) + var(--buehne) * (1 - var(--lauf,1)))}
+/* --mehr: ein Zehntel mehr Weg nur für den Übergang „Das Licht.“ → „Zuhause.“ (Leon 08.12.: wurde weggerissen). Muss zu MEHR in hero.js passen; die Raststellen (--p) zählen in alter Wegstrecke, die letzte liegt deshalb bei 1.04. */
+.ablauf.laeuft{--mehr:1.1;--weg:calc(var(--lauf,1) * var(--mehr));height:calc(1000vh * var(--weg) + var(--buehne) * (1 - var(--weg)))}
 /* Raststellen: beim Film, beim fertigen Strich, beim Stein, beim Licht und bei Zuhause bleibt das Scrollen hängen; über die Stufen kann man nicht hinwegschwingen */
 html.bewegt{scroll-snap-type:y proximity}
 .rast{display:none}

@@ -70,6 +70,7 @@
 
   // Ablauf. p läuft von 0 (oben) bis 1 (Seite geht weiter)
   var stand = 0, ziel = 0, laeuft = false, filmWeg = false, vorgeladen = false;
+  var MEHR = 1.1;   // muss zu --mehr in hero.css passen
   // Der Film schiebt sich über ein Fünftel des Wegs langsam nach oben weg; darunter wächst die Zeichnung von unten mit.
   var malen = function (p) {
     var f = teil(0, .2, p);
@@ -104,10 +105,14 @@
     E.l1.style.opacity = teil(.70, .76, p);
     E.l2.style.opacity = teil(.73, .80, p);
     E.l3.style.opacity = teil(.76, .83, p);
-    E.w3.style.opacity = teil(.74, .79, p) * (1 - teil(.88, .9, p));
-    E.umfeld.style.opacity = teil(.85, .9, p);
-    // Zuhause steht ab 94 % und bleibt bis zum Ende des Wegs stehen, damit es wirken kann
-    var t = teil(.9, .94, p);
+    // „Das Licht.“ geht langsam und hebt sich dabei leicht, erst dann steigt „Zuhause.“ auf; das Umfeld blendet über beide hinweg ein und
+    // verbindet sie. Die Wörter stehen an derselben Stelle, deshalb überlagern sie sich nur ganz kurz und blass (Leon 08.12.: wurde weggerissen).
+    var geht = teil(.865, .915, p);
+    E.w3.style.opacity = teil(.74, .79, p) * (1 - geht);
+    E.w3.style.transform = "translate3d(0," + (-geht * 18).toFixed(1) + "px,0)";
+    E.umfeld.style.opacity = teil(.85, .94, p);
+    // Zuhause steht ab 95,8 % und bleibt bis zum Ende des Wegs stehen, damit es wirken kann
+    var t = teil(.905, .958, p);
     E.ende.style.opacity = t; E.ende.style.visibility = t < .02 ? "hidden" : "visible";
     E.ende.style.transform = "translate3d(0," + ((1 - t) * 28).toFixed(1) + "px,0)";
 
@@ -132,7 +137,10 @@
     if (reduziert || aktiv !== 1) return;
     var r = ablauf.getBoundingClientRect(), weg = r.height - buehne.offsetHeight;
     var oben = parseFloat(getComputedStyle(buehne).top) || 0;
-    ziel = Math.max(0, Math.min(1, (oben - r.top) / weg));
+    // Der Weg ist um MEHR länger als der Ablauf (hero.css: --mehr). Das Stück kommt ganz dem Übergang „Das Licht.“ → „Zuhause.“ zugute:
+    // bis .86 läuft alles so schnell wie vorher, von .86 bis .96 fast doppelt so lang, danach bleibt „Zuhause.“ etwas länger stehen.
+    var u = Math.max(0, Math.min(MEHR, (oben - r.top) / weg * MEHR));
+    ziel = u <= .86 ? u : u <= 1.04 ? .86 + (u - .86) / .18 * .1 : Math.min(1, .96 + (u - 1.04) / (MEHR - 1.04) * .04);
     if (erst) { erst = false; stand = ziel; }   // beim Neuladen mitten auf der Seite sofort am richtigen Stand, ohne Anlauf
     if (!laeuft) { laeuft = true; requestAnimationFrame(bilden); }
   };
