@@ -191,29 +191,63 @@
     if (ar) { var at = form.querySelector('input[name="art"][value="' + ar[1] + '"]'); if (at) at.checked = true; }
     zeigen();
 
+    // Unterlagen: mehrere Dateien, nacheinander auswählbar, mit Liste zum Entfernen (zusammen höchstens 25 MB, mehr trägt eine E-Mail nicht)
+    var dz = form.querySelector("[data-dateien]"), dateien = [], malen = function () {};
+    if (dz) {
+      var wahl = dz.querySelector('input[type="file"]'), liste = dz.querySelector(".datei-liste"), dFehler = dz.querySelector(".fehler"), dKnopf = dz.querySelector(".datei-knopf");
+      var MAX_GESAMT = 25 * 1024 * 1024, MAX_ANZAHL = 10;
+      var gross = function (n) { return n >= 1048576 ? (n / 1048576).toFixed(1).replace(".", ",") + " MB" : Math.max(1, Math.round(n / 1024)) + " KB"; };
+      dz.classList.add("js");
+      malen = function () {
+        liste.textContent = "";
+        dateien.forEach(function (d, i) {
+          var li = document.createElement("li"), n = document.createElement("span"), g = document.createElement("small"), b = document.createElement("button");
+          n.textContent = d.name; g.textContent = gross(d.size);
+          b.type = "button"; b.textContent = "Entfernen"; b.setAttribute("aria-label", d.name + " entfernen");
+          b.addEventListener("click", function () { dateien.splice(i, 1); dFehler.textContent = ""; dz.classList.remove("ungueltig"); malen(); });
+          li.appendChild(n); li.appendChild(g); li.appendChild(b); liste.appendChild(li);
+        });
+        if (dKnopf) dKnopf.textContent = dateien.length ? "Weitere Datei hinzufügen" : "Dateien auswählen";
+      };
+      wahl.addEventListener("change", function () {
+        var meldung = "";
+        Array.prototype.forEach.call(wahl.files, function (d) {
+          var summe = dateien.reduce(function (s, x) { return s + x.size; }, 0);
+          if (!/\.(pdf|jpe?g|png)$/i.test(d.name)) { meldung = "Bitte nur PDF, JPG oder PNG auswählen."; return; }
+          if (dateien.some(function (x) { return x.name === d.name && x.size === d.size; })) return;
+          if (dateien.length >= MAX_ANZAHL) { meldung = "Mehr als " + MAX_ANZAHL + " Dateien gehen nicht."; return; }
+          if (summe + d.size > MAX_GESAMT) { meldung = "Zusammen sind höchstens 25 MB möglich. Größere Unterlagen bitte per E-Mail an info@engelshove.de."; return; }
+          dateien.push(d);
+        });
+        wahl.value = ""; dFehler.textContent = meldung; dz.classList.toggle("ungueltig", !!meldung); malen();
+      });
+    }
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var tel = form.querySelector('input[name="telefon"]'), mail = form.querySelector('input[name="email"]');
-      var feld = form.querySelector(".feld.rueck");
-      var ok = (tel && tel.value.trim()) || (mail && mail.value.trim());
-      if (feld) feld.classList.toggle("ungueltig", !ok);
-      if (!ok) { (tel || mail).focus(); return; }
+      var feld = form.querySelector(".feld.rueck"), nurMail = thema() === "bewerbung";
+      // Bewerbung: E-Mail ist Pflicht. Alles andere: Telefon oder E-Mail.
+      var ok = nurMail ? (mail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail.value.trim())) : ((tel && tel.value.trim()) || (mail && mail.value.trim()));
+      if (feld) { var ft = feld.querySelector(".fehler"); if (ft) ft.textContent = nurMail ? "Für eine Bewerbung bitte eine gültige E-Mail-Adresse eintragen." : "Bitte Telefon oder E-Mail angeben."; feld.classList.toggle("ungueltig", !ok); }
+      if (!ok) { ((nurMail ? mail : tel) || mail).focus(); return; }
       var best = form.querySelector(".bestaetigung");
       // Echter Versand, sobald das Formular ein Ziel hat (data-ziel). Ohne Ziel bleibt es bei der Vorschau unten.
       if (form.dataset.ziel) {
         var knopf = form.querySelector('button[type="submit"]'), alt = knopf.textContent, meldung = form.querySelector(".form-fehler");
         if (!meldung) { meldung = document.createElement("p"); meldung.className = "form-fehler"; meldung.setAttribute("role", "alert"); knopf.parentNode.insertBefore(meldung, knopf.nextSibling); }
         var daten = new FormData(form);
+        if (dz) { daten.delete("unterlagen"); dateien.forEach(function (d) { daten.append("unterlagen", d, d.name); }); }
         daten.set("thema", thema()); daten.set("dauer", String(Date.now() - geladen)); daten.set("seite", location.pathname.split("/").pop() || "index.html");
         daten.set("id", form.dataset.id || (form.dataset.id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : "00000000-0000-4000-8000-" + String(Date.now()).slice(-12)));
         knopf.disabled = true; knopf.textContent = "Wird gesendet …"; meldung.textContent = "";
         fetch(form.dataset.ziel, { method: "POST", body: daten }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); }).then(function (x) {
           knopf.disabled = false; knopf.textContent = alt;
-          if (!x.ok) { meldung.textContent = (x.j && x.j.errors && (x.j.errors.telefon || x.j.errors.email || x.j.errors.lebenslauf)) || (x.j && x.j.error) || "Das hat leider nicht geklappt. Bitte rufen Sie uns an: 05973 / 90 923 0."; return; }
+          if (!x.ok) { meldung.textContent = (x.j && x.j.errors && (x.j.errors.telefon || x.j.errors.email || x.j.errors.unterlagen || x.j.errors.lebenslauf)) || (x.j && x.j.error) || "Das hat leider nicht geklappt. Bitte rufen Sie uns an: 05973 / 90 923 0."; return; }
           form.dataset.id = "";
           if (best) { var tx = best.querySelector("[data-text]"); if (tx) tx.textContent = thema() === "bewerbung" ? "Ihre Bewerbung ist bei uns. Wir melden uns bei Ihnen." : "Ihre Nachricht ist bei uns. Wir melden uns bei Ihnen."; best.classList.add("sichtbar"); best.setAttribute("tabindex", "-1"); best.focus(); }
           if (window.lzZaehl) window.lzZaehl('ab');
-          form.reset(); zeigen();
+          form.reset(); dateien.length = 0; malen(); zeigen();
         }).catch(function () { knopf.disabled = false; knopf.textContent = alt; meldung.textContent = "Keine Verbindung. Bitte noch einmal versuchen oder anrufen: 05973 / 90 923 0."; });
         return;
       }

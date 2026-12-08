@@ -37,10 +37,22 @@
 .kb-liste span{display:block;margin-top:3px;color:var(--hell-leise);font-size:14px}
 .kb-liste i{display:block;margin-top:2px;color:var(--licht);font-style:normal;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
 .kb-form{position:relative}
-.kb-form-in{position:sticky;top:calc(var(--leiste) + var(--kopfhoehe) + 16px)}
+.kb-form-in{position:sticky;top:calc(var(--leiste) + var(--kopfhoehe) + 16px);max-height:calc(100vh - var(--leiste) - var(--kopfhoehe) - 32px);max-height:calc(100dvh - var(--leiste) - var(--kopfhoehe) - 32px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:auto;scrollbar-width:thin;scrollbar-color:var(--hell-leise) transparent}
+.kb-form .zwei-felder>.feld{min-width:0}.kb-form .zwei-felder input{min-width:0;width:100%}@media (max-width:1250px){.kb-form .zwei-felder{grid-template-columns:1fr}}.kb-form-in::-webkit-scrollbar{width:8px}.kb-form-in::-webkit-scrollbar-thumb{background:var(--hell-leise)}
+[data-dateien].js input[type=file]{position:absolute;width:1px;height:1px;min-height:0;padding:0;opacity:0;overflow:hidden;clip-path:inset(50%)}
+[data-dateien]:not(.js) .datei-knopf{display:none}
+.feld .datei-knopf{display:flex;align-items:center;justify-content:center;min-height:54px;padding:13px 16px;border:1px dashed var(--hell-leise);color:var(--hell);font-size:17px;font-weight:450;cursor:pointer}
+.feld .datei-knopf:hover,[data-dateien] input[type=file]:focus-visible~.datei-knopf{border-color:var(--licht);color:#fff}
+.datei-liste{list-style:none;margin:0;padding:0}
+.datei-liste li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}
+.datei-liste li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--hell)}
+.datei-liste li small{flex:none;color:var(--hell-leise);font-size:14px}
+.datei-liste li button{flex:none;padding:6px 10px;background:none;border:1px solid var(--hell-leise);color:var(--hell);font:inherit;font-size:14px;cursor:pointer}
+.datei-liste li button:hover{border-color:var(--licht)}
+.datei-hinweis{color:var(--hell-leise);font-size:15px}
 .kb-form-in h2{margin:0 0 20px;font-size:clamp(26px,2.6vw,40px);font-weight:200;line-height:1.1}
 .kb-form .formular{max-width:none}
-@media (max-width:900px){.kb{grid-template-columns:minmax(0,1fr)}.kb>*{min-width:0}.kb-form-in{position:static}.kb-liste{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.kb-liste li{flex:none;width:62vw;max-width:300px;scroll-snap-align:center;opacity:1;transform:none}.kb-liste img{filter:none}}
+@media (max-width:900px){.kb{grid-template-columns:minmax(0,1fr)}.kb>*{min-width:0}.kb-form-in{position:static;max-height:none;overflow:visible}.kb-liste{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.kb-liste li{flex:none;width:62vw;max-width:300px;scroll-snap-align:center;opacity:1;transform:none}.kb-liste img{filter:none}}
 
 /* Stile: drei große Bilder, jedes klappt Beispiele auf */
 .stile{background:#000;color:var(--hell)}

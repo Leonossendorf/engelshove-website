@@ -25,7 +25,7 @@
 <style>:root{--leiste:0px}</style>
 <link rel="stylesheet" href="css/karriere.css?v=20261120a">
 <link rel="stylesheet" href="css/steckbrief.css?v=20261205b">
-<link rel="stylesheet" href="css/seiten.css?v=20261121b">
+<link rel="stylesheet" href="css/seiten.css?v=20261208a">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -103,13 +103,18 @@
       <input type="radio" id="st2" name="stelle" value="baustelle"><label for="st2">Baustelle</label>
       <input type="radio" id="st3" name="stelle" value="ausbildung"><label for="st3">Ausbildung oder Werkstudium</label>
       <input type="radio" id="st4" name="stelle" value="initiativ"><label for="st4">Initiativ</label></div></fieldset>
-    <p class="rueckweg">Pflicht ist nur ein Rückweg: Telefon oder E-Mail.</p>
+    <p class="rueckweg">Pflicht ist nur Ihre E-Mail-Adresse.</p>
     <div class="zwei-felder">
-      <div class="feld rueck"><label for="b-tel">Telefon</label><input id="b-tel" name="telefon" type="tel" autocomplete="tel"><span class="fehler">Bitte Telefon oder E-Mail angeben.</span></div>
-      <div class="feld"><label for="b-mail">E-Mail</label><input id="b-mail" name="email" type="email" autocomplete="email"></div>
+      <div class="feld rueck"><label for="b-mail">E-Mail</label><input id="b-mail" name="email" type="email" autocomplete="email" required><span class="fehler">Bitte eine E-Mail-Adresse eintragen.</span></div>
+      <div class="feld"><label for="b-tel">Telefon <span class="opt">(Angabe optional)</span></label><input id="b-tel" name="telefon" type="tel" autocomplete="tel"></div>
     </div>
     <div class="feld"><label for="b-name">Name <span class="opt">(Angabe optional)</span></label><input id="b-name" name="name" type="text" autocomplete="name"></div>
-    <div class="feld"><label for="b-cv">Lebenslauf <span class="opt">(Angabe optional)</span></label><input id="b-cv" name="lebenslauf" type="file" accept=".pdf,.jpg,.png"></div>
+    <div class="feld" data-dateien><label for="b-cv">Unterlagen <span class="opt">(Angabe optional)</span></label>
+      <input id="b-cv" name="unterlagen" type="file" accept=".pdf,.jpg,.jpeg,.png" multiple>
+      <label class="datei-knopf" for="b-cv">Dateien auswählen</label>
+      <ul class="datei-liste"></ul>
+      <span class="datei-hinweis">Anschreiben, Lebenslauf, Zeugnisse: mehrere Dateien möglich. PDF, JPG oder PNG, zusammen bis 25 MB.</span>
+      <span class="fehler" role="alert"></span></div>
     <div class="feld"><label for="b-text">Ein paar Sätze, wenn Sie mögen <span class="opt">(Angabe optional)</span></label><textarea id="b-text" name="text" rows="4"></textarea></div>
     <button class="btn" type="submit">Bewerbung abschicken</button>
     <p class="demo-note">Oder klassisch per Mail an <a href="mailto:info@engelshove.de">info@engelshove.de</a>.</p>
@@ -137,7 +142,7 @@
   </div>
 </footer>
 <div class="daumen" aria-label="Schnellkontakt"><a class="d-tel" href="tel:+495973909230">Anrufen</a><a class="d-anf" href="#bewerbung">Jetzt bewerben</a></div>
-<script src="js/app.js?v=20261207z"></script>
+<script src="js/app.js?v=20261208a"></script>
 <a class="bw-float" href="#bewerbung">Jetzt bewerben</a>
 <script src="js/karriere.js?v=20261120a"></script>
 <dialog class="tu-dialog" id="tu-dialog" aria-label="Steckbrief"><button type="button" class="d-zu" aria-label="Schließen">Schließen</button><div class="tu-d-bild"></div><div class="tu-d-text"><p class="plan"></p><h3></h3><p class="tu-d-rolle"></p><div class="tu-d-info"></div><a class="btn tu-d-knopf" href="kontakt.html?thema=bauvorhaben">Anfrage an das Büro</a></div></dialog>
