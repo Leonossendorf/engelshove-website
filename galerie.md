@@ -1,6 +1,6 @@
 # Bilder aus unseren Projekten – Engelshove Bau
 
-> Bildergalerie mit 146 Fotos aus Häusern von Engelshove Bau: außen, innen, Küche, Bad, Garten und Pool, am Abend. Nach Rubriken wählbar.
+> Bildergalerie mit 145 Fotos aus Häusern von Engelshove Bau: außen, innen, Küche, Bad, Garten und Pool, am Abend. Nach Rubriken wählbar.
 
 Quelle: https://www.engelshove.de/galerie.html
 
@@ -51,8 +51,6 @@ Quelle: https://www.engelshove.de/galerie.html
 [Der Giebel im Wasser](https://www.engelshove.de/projekte.html#p-bentheim)
 
 [Wohnen um den Innenhof](https://www.engelshove.de/projekte.html#p-coesfeld)
-
-[Mit der Umgebung im Dialog](https://www.engelshove.de/projekt-lichtband.html)
 
 [Architektur mit fließenden Übergängen](https://www.engelshove.de/projekte.html#p-steinfurt)
 
