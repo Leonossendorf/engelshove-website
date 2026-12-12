@@ -1,6 +1,6 @@
-# Garten und Pool mit dem Haus planen – Engelshove Bau
+# Garten und Pool planen im Kreis Steinfurt – Engelshove Bau
 
-> Terrasse, Pool, Wege und Bepflanzung: Engelshove Bau plant den Garten auf Wunsch gleich mit dem Haus. Beispiele aus unseren Projekten.
+> Terrasse, Pool, Wege und Bepflanzung: Engelshove Bau aus Neuenkirchen bei Rheine plant den Garten auf Wunsch gleich mit dem Haus. Mit Beispielen.
 
 Quelle: https://www.engelshove.de/garten-und-pools.html
 

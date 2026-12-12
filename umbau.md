@@ -1,6 +1,6 @@
-# Haus umbauen und modernisieren mit Architekt – Engelshove Bau
+# Haus umbauen mit Architekt in Rheine und Umgebung – Engelshove
 
-> Umbau und Modernisierung von Engelshove Bau: aus einem Bestandshaus wird ein neues Haus. Beispiele vorher und nachher.
+> Umbau und Modernisierung von Engelshove Bau in Neuenkirchen bei Rheine (Kreis Steinfurt): aus dem Bestand wird ein neues Haus. Vorher und nachher.
 
 Quelle: https://www.engelshove.de/umbau.html
 

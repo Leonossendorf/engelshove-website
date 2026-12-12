@@ -1,6 +1,6 @@
-# Gewerbebau: Firmensitz, Büro, Praxis – Engelshove Bau
+# Gewerbebau in Rheine und im Kreis Steinfurt – Engelshove Bau
 
-> Gewerbebau von Engelshove Bau: Firmensitz, Büro, Praxis, Wohn- und Geschäftshaus. Referenzen mit Fotos, geplant und gebaut aus einer Hand.
+> Firmensitz, Büro, Praxis, Wohn- und Geschäftshaus: Gewerbebau aus einer Hand von Engelshove Bau, Neuenkirchen bei Rheine (Kreis Steinfurt).
 
 Quelle: https://www.engelshove.de/gewerbebau.html
 

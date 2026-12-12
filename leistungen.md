@@ -1,6 +1,6 @@
-# Hausbau aus einer Hand: Planung, Bau, Bauleitung – Engelshove Bau
+# Hausbau aus einer Hand im Kreis Steinfurt – Engelshove Bau
 
-> Wohnhaus, Umbau, Gewerbebau, Garten und Pool: Engelshove Bau plant und baut aus einer Hand. Mit Antworten auf häufige Fragen zum Hausbau.
+> Wohnhaus, Umbau, Gewerbebau, Garten und Pool: Engelshove Bau aus Neuenkirchen bei Rheine plant und baut aus einer Hand. Mit Antworten auf häufige Fragen.
 
 Quelle: https://www.engelshove.de/leistungen.html
 

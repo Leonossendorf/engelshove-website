@@ -1,6 +1,6 @@
-# Projekte und Referenzen – Engelshove Bau, Neuenkirchen
+# Projekte und Referenzen – Engelshove, Neuenkirchen bei Rheine
 
-> Wohnhäuser, Umbauten und Gewerbebauten von Engelshove Bau: eine Auswahl aus über 800 Projekten, mit Karte und Fotos.
+> Wohnhäuser, Umbauten und Gewerbebauten von Engelshove Bau aus Neuenkirchen bei Rheine: eine Auswahl aus über 800 Projekten, mit Karte und Fotos.
 
 Quelle: https://www.engelshove.de/projekte.html
 

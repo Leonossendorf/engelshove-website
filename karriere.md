@@ -1,6 +1,6 @@
-# Jobs und Ausbildung am Bau in Neuenkirchen – Engelshove Bau
+# Jobs und Ausbildung am Bau in Neuenkirchen bei Rheine – Engelshove
 
-> Wir suchen Verstärkung: Bauzeichner, Architektur, Büro, Maurer, Azubis und Werkstudenten bei Engelshove Bau in Neuenkirchen. Bewerbung in zwei Minuten.
+> Wir suchen Verstärkung: Bauzeichner, Architektur, Büro, Maurer, Azubis und Werkstudenten bei Engelshove Bau in Neuenkirchen bei Rheine. In zwei Minuten beworben.
 
 Quelle: https://www.engelshove.de/karriere.html
 

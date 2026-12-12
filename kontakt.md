@@ -1,4 +1,4 @@
-# Kontakt und Anfahrt – Engelshove Bau GmbH, Neuenkirchen
+# Kontakt und Anfahrt – Engelshove Bau, Neuenkirchen bei Rheine
 
 > Engelshove Bau GmbH, Dieselstraße 3, 48485 Neuenkirchen. Telefon 05973 909230, Mo–Fr 08–17 Uhr. Anfrage mit Eckdaten für Neubau, Umbau und Gewerbe.
 

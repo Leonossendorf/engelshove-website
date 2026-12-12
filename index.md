@@ -1,6 +1,6 @@
 # Engelshove Bau – Architektur und Bauunternehmen in Neuenkirchen bei Rheine
 
-> Engelshove Bau GmbH plant und baut Wohnhäuser und Gewerbebauten aus einer Hand: eigene Architektinnen, Bauleiter und Maurer in Neuenkirchen.
+> Engelshove Bau GmbH in Neuenkirchen bei Rheine (Kreis Steinfurt) plant und baut Wohnhäuser und Gewerbebauten: eigene Architektinnen, Bauleiter und Maurer.
 
 Quelle: https://www.engelshove.de/
 

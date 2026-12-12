@@ -1,6 +1,6 @@
-# Bilder aus unseren Projekten – Engelshove Bau
+# Bilder unserer Häuser – Engelshove Bau, Neuenkirchen bei Rheine
 
-> Bildergalerie mit 145 Fotos aus Häusern von Engelshove Bau: außen, innen, Küche, Bad, Garten und Pool, am Abend. Nach Rubriken wählbar.
+> Bildergalerie mit 145 Fotos aus Häusern von Engelshove Bau, Neuenkirchen bei Rheine: außen, innen, Küche, Bad, Garten und Pool, am Abend.
 
 Quelle: https://www.engelshove.de/galerie.html
 
