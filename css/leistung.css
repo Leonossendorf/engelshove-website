@@ -1,0 +1,39 @@
+
+/* Leistungsseiten (15 Schritte), 15.12.2026 */
+.ls-wege{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:28px}
+.ls-strich{border-top:1px solid var(--haar);border-bottom:1px solid var(--haar);padding:20px var(--gutter);overflow-x:auto;scrollbar-width:none}
+.ls-strich::-webkit-scrollbar{display:none}
+.ls-strich>ol{display:flex;gap:28px;list-style:none;margin:0 auto;padding:0;max-width:var(--max);min-width:max-content}
+.ls-gr>b{display:block;margin-bottom:12px;color:var(--hell-sacht);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.ls-gr ol{display:flex;list-style:none;margin:0;padding:0}
+.ls-gr li a,.ls-leer{position:relative;display:block;padding:18px 16px 0 0;color:var(--hell-leise);font-size:13px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.ls-gr li a::before,.ls-leer::before{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:var(--haar)}
+.ls-gr li i{position:absolute;left:0;top:1px;width:9px;height:9px;border:1px solid var(--hell-sacht);background:#000}
+.ls-gr li a:hover{color:var(--hell)}.ls-gr li a:hover i{border-color:var(--licht)}
+.ls-gr li[aria-current] a{color:var(--licht)}
+.ls-gr li[aria-current] i{width:22px;height:11px;top:0;background:var(--licht);border-color:var(--licht)}
+.ls-held{margin:0}.ls-held img{display:block;width:100%;height:min(78vh,860px);object-fit:cover}
+.ls-ab .wrap{display:grid;gap:clamp(24px,4vw,72px);align-items:center}
+.ls-mit .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ls-um .ls-fig{order:-1}
+.ls-text{max-width:62ch}.ls-text h2{margin-bottom:.6em}
+.ls-text p{font-size:18px;line-height:1.6;color:var(--hell-leise)}
+.ls-fig{margin:0}.ls-fig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ls-ablauf ol{list-style:none;margin:clamp(22px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid var(--haar)}
+.ls-ablauf li{padding:22px 24px 26px 0;border-bottom:1px solid var(--haar)}
+.ls-ablauf li span{display:block;font-family:var(--schrift-gross);font-stretch:125%;font-weight:200;font-size:clamp(40px,4vw,64px);line-height:1;color:var(--licht)}
+.ls-ablauf li b{display:block;margin:14px 0 6px;font-family:var(--schrift-gross);font-stretch:125%;font-weight:400;font-size:20px}
+.ls-ablauf li p{margin:0;color:var(--hell-leise)}
+.ls-bsp ul{list-style:none;margin:clamp(22px,3vw,40px) 0 0;padding:0;border-top:1px solid var(--haar)}
+.ls-bsp li a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--haar);color:var(--hell);text-decoration:none}
+.ls-bsp li b{font-family:var(--schrift-gross);font-stretch:125%;font-weight:300;font-size:clamp(22px,2.2vw,32px);line-height:1.15}
+.ls-bsp li span{color:var(--hell-leise)}.ls-bsp li a:hover b{color:var(--licht)}
+.ls-q{font-size:14px;color:var(--hell-sacht)}
+.ls-nbs{padding-top:0;padding-bottom:0}.ls-nb{color:var(--hell-leise)}.ls-nb a{color:var(--hell);text-underline-offset:4px}
+.ls-weiter .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ls-weiter a{display:block;padding:26px 0;border-top:1px solid var(--haar);color:var(--hell);text-decoration:none}
+.ls-weiter .ls-nach{text-align:right}
+.ls-weiter small{display:block;color:var(--hell-sacht);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.ls-weiter b{display:block;margin-top:8px;font-family:var(--schrift-gross);font-stretch:125%;font-weight:250;font-size:clamp(26px,3.2vw,48px);line-height:1.05}
+.ls-weiter a:hover b{color:var(--licht)}
+@media (max-width:860px){.ls-mit .wrap,.ls-bsp li a{grid-template-columns:1fr}.ls-um .ls-fig{order:0}.ls-held img{height:56vh}.ls-weiter .wrap{grid-template-columns:1fr}.ls-weiter .ls-nach{text-align:left}}
