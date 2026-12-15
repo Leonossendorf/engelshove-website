@@ -19,7 +19,7 @@
       akt = (i + D.length) % D.length; var d = D[akt];
       bild.innerHTML = d.b.replace('loading="lazy"', ""); plan.textContent = d.g + " · Schritt " + (akt + 1) + " von " + D.length; h3.textContent = d.t; x.textContent = d.x;
     };
-    alle(document, ".hd-k").forEach(function (b) { b.addEventListener("click", function () { zeig(parseInt(b.dataset.i, 10)); oeffnen(hd); }); });
+    alle(document, ".hd-k[data-i]").forEach(function (b) { b.addEventListener("click", function () { zeig(parseInt(b.dataset.i, 10)); oeffnen(hd); }); });
     hd.querySelector(".hd-d-vor").addEventListener("click", function () { zeig(akt - 1); });
     hd.querySelector(".hd-d-weiter").addEventListener("click", function () { zeig(akt + 1); });
     hd.addEventListener("keydown", function (e) { if (e.key === "ArrowRight") zeig(akt + 1); if (e.key === "ArrowLeft") zeig(akt - 1); });
