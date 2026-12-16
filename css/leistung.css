@@ -83,3 +83,31 @@
 .ls-p-pfeil::after{right:-4px;top:auto;bottom:0;transform:rotate(135deg)}
 }
 @media (max-width:860px){.ls-mit .wrap,.ls-bsp li a{grid-template-columns:1fr}.ls-um .ls-fig{order:0}.ls-weiter .wrap{grid-template-columns:1fr}.ls-weiter .ls-nach{text-align:left}}
+
+/* Ortsseiten, 16.12.2026 */
+.op-projekte h2{margin-bottom:clamp(30px,4vw,60px)}
+.op-p{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(22px,3.4vw,60px);align-items:start;padding:clamp(28px,4vw,56px) 0;border-top:1px solid var(--haar)}
+.op-um .op-gross{order:2}
+.op-gross{margin:0}.op-gross img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.op-text h3{margin:.4em 0 .5em;font-family:var(--schrift-gross);font-stretch:125%;font-weight:300;font-size:clamp(26px,2.6vw,40px);line-height:1.1}
+.op-text p{color:var(--hell-leise);font-size:17px;line-height:1.6}
+.op-klein{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0 4px}
+.op-klein figure{margin:0}.op-klein img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.op-presse{list-style:none;margin:0;padding:0;border-top:1px solid var(--haar)}
+.op-presse li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:6px 24px;padding:22px 0;border-bottom:1px solid var(--haar)}
+.op-presse b{font-family:var(--schrift-gross);font-stretch:125%;font-weight:300;font-size:clamp(22px,2vw,30px);line-height:1.15}
+.op-presse span{color:var(--hell-leise)}.op-presse .op-pl{grid-column:2}.op-presse a{color:var(--hell);text-underline-offset:4px}
+.op-ohne{max-width:62ch;margin-top:clamp(22px,3vw,40px);color:var(--hell-leise);font-size:17px}
+.op-ohne a{color:var(--hell);text-underline-offset:4px}
+.op-warum ul{list-style:none;margin:clamp(22px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px)}
+.op-warum b{display:block;margin-bottom:8px;font-family:var(--schrift-gross);font-stretch:125%;font-weight:400;font-size:22px;color:var(--licht)}
+.op-warum p{margin:0;color:var(--hell-leise)}
+.op-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,48px) clamp(24px,4vw,64px);margin-top:clamp(22px,3vw,40px)}
+.op-l h3{margin:0 0 8px;font-size:20px}.op-l p{margin:0 0 8px;color:var(--hell-leise)}
+.op-ablauf{padding-bottom:clamp(30px,4vw,50px)}
+.op-nb ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.op-nb a{display:block;padding:22px 0;border-top:1px solid var(--haar);color:var(--hell);text-decoration:none}
+.op-nb small{display:block;color:var(--hell-sacht);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.op-nb b{display:block;margin-top:6px;font-family:var(--schrift-gross);font-stretch:125%;font-weight:250;font-size:clamp(24px,2.6vw,38px)}
+.op-nb a:hover b{color:var(--licht)}
+@media (max-width:860px){.op-p{grid-template-columns:1fr}.op-um .op-gross{order:0}.op-presse li{grid-template-columns:1fr}.op-presse .op-pl{grid-column:1}.op-warum ul,.op-l{grid-template-columns:1fr}.op-nb ul{grid-template-columns:1fr 1fr}}
