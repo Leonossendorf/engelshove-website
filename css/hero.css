@@ -422,3 +422,17 @@ html:not(.bewegt) .p-note .note-linie i{transform:none}
 @media (max-width:760px) and (max-aspect-ratio:6/5){.jb-fam .jb-pic{top:36%;aspect-ratio:1.42}}
 /* Bilder der Licht-Szene laden erst nach dem Start (js/hero.js, szeneLaden): bis dahin nichts zeigen, auch keinen Bildtext */
 .szene img:not([src]){visibility:hidden}
+
+/* Hero-Test auf /neu (16.12.2026). A und B: Blätter, die man nach oben schiebt (hero.js, data-hero am html). C: derselbe Ablauf, am Handy mit weniger als halbem Weg. */
+.blaetter .held-buehne>.szene-rahmen,.blaetter .held-buehne>.wort,.blaetter .held-buehne>.ende,.blaetter .zeiger{display:none}
+.blatt{position:absolute;inset:0;overflow:hidden;background:#000;will-change:transform;box-shadow:0 22px 44px rgba(0,0,0,.7)}
+.blaetter .film-schicht{box-shadow:0 22px 44px rgba(0,0,0,.7)}
+.blatt .wort,.blaetter-b .film-schicht>.wort{display:block;opacity:1}
+.blatt .ende{opacity:1;visibility:visible}
+.blatt .ende .ende-weg{margin-top:clamp(10px,2vh,22px)}
+.blaetter .rast2{display:block;position:absolute;left:0;width:1px;height:1px;scroll-snap-align:start;scroll-snap-stop:always}
+.blaetter .wink.da::after{content:"Nach oben schieben";position:absolute;left:50%;top:-20px;transform:translateX(-50%);white-space:nowrap;color:var(--hell);font-size:11px;letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 10px #000}
+.blaetter-b .film-schicht video,.blaetter-b .film-schicht .held-knoepfe{display:none}
+.blaetter-b .film-schicht>.szene-rahmen{z-index:1}
+.blaetter-b .film-schicht .held-text h1{-webkit-text-stroke:10px #000;paint-order:stroke fill}
+@media (max-width:860px){html[data-hero="c"] .ablauf.laeuft{--lauf:.32}}

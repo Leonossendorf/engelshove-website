@@ -11,6 +11,9 @@
     l1: el(".l1"), l2: el(".l2"), l3: el(".l3"), umfeld: el(".e-umfeld"), w1: el(".w1"), w2: el(".w2"), w3: el(".w3"), ende: el(".ende"), wink: el(".wink") };
   var kontur = Array.prototype.slice.call(ablauf.querySelectorAll(".kontur path"));
   var aktiv = 1;
+  // Hero-Test auf /neu (Leon 16.12.): data-hero="a" oder "b" am <html> schaltet auf Blätter um, die man nach oben schiebt. "c" ist nur CSS (kürzerer Weg).
+  var modus = (document.documentElement.getAttribute("data-hero") || "").toLowerCase();
+  var blatt = !reduziert && (modus === "a" || modus === "b");
   var teil = function (a, b, p) { var t = Math.max(0, Math.min(1, (p - a) / (b - a))); return t * t * (3 - 2 * t); };
   var strecke = function (a, b, p) { return Math.max(0, Math.min(1, (p - a) / (b - a))); };
 
@@ -135,6 +138,7 @@
   var erst = true;
   var messen = function () {
     if (reduziert || aktiv !== 1) return;
+    if (blatt) { if (!blattPlan) { blattPlan = true; requestAnimationFrame(blattMalen); } return; }
     var r = ablauf.getBoundingClientRect(), weg = r.height - buehne.offsetHeight;
     var oben = parseFloat(getComputedStyle(buehne).top) || 0;
     // Der Weg ist um MEHR länger als der Ablauf (hero.css: --mehr). Das Stück kommt ganz dem Übergang „Das Licht.“ → „Zuhause.“ zugute:
@@ -221,7 +225,7 @@
 
   // mauerStart (WebGL für das Haus aus Steinen) läuft nicht mehr beim Öffnen, sondern erst mit szeneLaden: Die Szene liegt unter dem Film,
   // und die Vorbereitung kostet auf langsamen Handys ein bis zwei Sekunden Rechenzeit (25.11., Googles PageSpeed).
-  if (!reduziert) { ablauf.classList.add("laeuft"); malen(0); }
+  if (!reduziert && !blatt) { ablauf.classList.add("laeuft"); malen(0); }
   knopfText();
   var plan = false;
   var beimScrollen = function () {
@@ -246,9 +250,82 @@
   };
   if (reduziert) szeneLaden();
   else ["scroll", "wheel", "touchstart", "pointerdown", "keydown"].forEach(function (n) { window.addEventListener(n, szeneLaden, { passive: true, once: true }); });
-  var filmLos = function () { setTimeout(szeneLaden, 2500); setTimeout(function () { bereit = true; if (sollLaufen() && film.paused) filmStart(); }, 150); };
+  var filmLos = function () { if (blatt && modus === "b") return; setTimeout(szeneLaden, 2500); setTimeout(function () { bereit = true; if (sollLaufen() && film.paused) filmStart(); }, 150); };
   if (document.readyState === "complete") filmLos(); else window.addEventListener("load", filmLos);
   // Wer keinen Film sieht, bekommt den Hinweis nach ein paar Sekunden
   setTimeout(function () { if (film.paused) wink(true); }, 8000);
+
+  // ---- Hero-Test A und B: Blätter ----
+  // A: Film, Skizze, Stein, Licht liegen übereinander. Jedes Schieben nach oben nimmt das oberste Blatt weg. Am Ende „Das Licht.“ mit Link zur Galerie.
+  // B: Die Seite beginnt mit der Skizze (ohne Film). Einmal schieben, und darunter liegt das fertige Haus: „Bis zu Ihrem Zuhause.“
+  var blaetter = [], blattPlan = false, blattOben = 0;
+  var blattMalen = function () {
+    blattPlan = false;
+    var H = buehne.offsetHeight || 1, s = Math.max(0, Math.min(blaetter.length - 1, (blattOben - ablauf.getBoundingClientRect().top) / H));
+    for (var i = 0; i < blaetter.length - 1; i++) {
+      var t = Math.max(0, Math.min(1, s - i));
+      blaetter[i].style.transform = "translate3d(0," + (-t * 100.6).toFixed(2) + "%,0)";
+      blaetter[i].style.visibility = t >= 1 ? "hidden" : "visible";
+    }
+    if (modus === "a") filmLage(Math.min(1, s));
+  };
+  var blattStart = function () {
+    szeneDa = true;
+    Array.prototype.forEach.call(ablauf.querySelectorAll("img[data-src]"), function (b) {
+      if (b.dataset.srcset) b.setAttribute("srcset", b.dataset.srcset);
+      b.setAttribute("src", b.dataset.src);
+    });
+    var rahmen = ablauf.querySelector(".szene-rahmen");
+    var szeneKopie = function (zeigen, gross) {
+      var r = rahmen.cloneNode(true), c = r.querySelector("canvas"); if (c) c.parentNode.removeChild(c);
+      Array.prototype.forEach.call(r.querySelectorAll(".ebene, .licht"), function (x) {
+        var an = zeigen.some(function (k) { return x.classList.contains(k); });
+        x.style.opacity = an ? 1 : 0; x.style.visibility = an ? "visible" : "hidden"; x.style.clipPath = "";
+      });
+      Array.prototype.forEach.call(r.querySelectorAll(".boden, .kontur path"), function (x) { x.style.strokeDashoffset = 0; });
+      var m = r.querySelector(".mittel"), f = r.querySelector(".fein"); if (m) m.style.opacity = 1; if (f) f.style.opacity = .68;
+      if (gross) r.querySelector(".szene").style.transform = "translateX(-50%) scale(1.05)";
+      return r;
+    };
+    var pfeil = function () { var w = document.createElement("div"); w.className = "wink da blatt-wink"; w.setAttribute("aria-hidden", "true"); w.innerHTML = "<i></i><i></i>"; return w; };
+    var neuesBlatt = function (name, zeigen, wort, wortKlasse, gross) {
+      var d = document.createElement("div"); d.className = "blatt blatt-" + name;
+      d.appendChild(szeneKopie(zeigen, gross));
+      if (wort) { var w = document.createElement("p"); w.className = "wort " + wortKlasse; w.textContent = wort; d.appendChild(w); }
+      return d;
+    };
+    var licht = ["e-tag", "e-dunkel", "licht", "e-umfeld"];
+    var galerie = (ablauf.querySelector(".ende-weg") || {}).href || "galerie.html";
+    var ende = function (wort) {
+      var e = document.createElement("div"); e.className = "held-text ende";
+      e.innerHTML = (wort ? '<p class="zuhause-wort"></p>' : "") + '<a class="ende-weg" href="' + galerie + '"><span>Alle Bilder ansehen</span></a>';
+      if (wort) e.firstChild.textContent = wort;
+      return e;
+    };
+    ablauf.classList.add("blaetter", "blaetter-" + modus);
+    if (modus === "a") {
+      var b1 = neuesBlatt("skizze", ["e-linien"], "Der Strich.", "wort--frei"), b2 = neuesBlatt("stein", ["e-tag"], "Der Stein.", "wort--frei"), b3 = neuesBlatt("licht", licht, "", "", true);
+      b1.appendChild(pfeil()); b2.appendChild(pfeil()); b3.appendChild(ende("Das Licht."));
+      blaetter = [E.film, b1, b2, b3];
+    } else {
+      // B: Das Filmblatt wird zur Skizze (der Film lädt nicht), darunter das fertige Haus
+      angehalten = true;
+      var sk = szeneKopie(["e-linien"], false); sk.classList.add("blatt-skizze-innen");
+      E.film.insertBefore(sk, E.film.firstChild);
+      var z = neuesBlatt("licht", licht, "", "", true); z.appendChild(ende("Bis zu Ihrem Zuhause."));
+      blaetter = [E.film, z];
+    }
+    for (var i = 1; i < blaetter.length; i++) { blaetter[i].style.zIndex = 6 - i; buehne.appendChild(blaetter[i]); }
+    ablauf.style.height = "calc(var(--buehne) * " + blaetter.length + ")";
+    for (var k = 0; k < blaetter.length; k++) {
+      var rast = document.createElement("i"); rast.className = "rast2";
+      rast.style.top = "calc(var(--buehne) * " + k + " - var(--leiste))"; ablauf.appendChild(rast);
+    }
+    blattOben = parseFloat(getComputedStyle(buehne).top) || 0;
+    window.addEventListener("resize", function () { blattOben = parseFloat(getComputedStyle(buehne).top) || 0; });
+    winkAn = true; if (E.wink) E.wink.classList.add("da");
+    blattMalen();
+  };
+  if (blatt) blattStart();
   messen(); kopfGrund();
 })();
