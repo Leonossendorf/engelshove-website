@@ -1,3 +1,4 @@
+@media (max-width:860px){.ls-fakten.ls-nur-gross{display:none}}
 
 /* Leistungsseiten (15 Schritte), 15.12.2026 */
 .ls-wege{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:28px}
