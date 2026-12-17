@@ -71,6 +71,8 @@
   // Ablauf. p läuft von 0 (oben) bis 1 (Seite geht weiter)
   var stand = 0, ziel = 0, laeuft = false, filmWeg = false, vorgeladen = false;
   var MEHR = 1.1;   // muss zu --mehr in hero.css passen
+  // Handy-Fassung auf /neu: „Der Stein.“ bleibt stehen, bis die Mauer fertig ist (Leon 17.12.), und geht erst danach. Am Rechner unverändert.
+  var steinSpaeter = document.documentElement.getAttribute("data-hero") === "c" && window.matchMedia && window.matchMedia("(max-width:860px)").matches ? .045 : 0;
   // Der Film schiebt sich über ein Fünftel des Wegs langsam nach oben weg; darunter wächst die Zeichnung von unten mit.
   var malen = function (p) {
     var f = teil(0, .2, p);
@@ -97,7 +99,7 @@
       E.tag.style.opacity = q > 0 ? 1 : 0;
       E.tag.style.clipPath = "inset(" + (1 - q) * 100 + "% 0 0 0)";
     }
-    E.w2.style.opacity = teil(.38, .42, p) * (1 - teil(.56, .6, p));
+    E.w2.style.opacity = teil(.38, .42, p) * (1 - teil(.56 + steinSpaeter, .6 + steinSpaeter, p));
     E.linien.style.opacity = 1 - teil(.56, .64, p);
     E.linien.style.visibility = p > .64 ? "hidden" : "visible";
 
