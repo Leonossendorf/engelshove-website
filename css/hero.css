@@ -425,4 +425,4 @@ html:not(.bewegt) .p-note .note-linie i{transform:none}
 
 /* Handy-Hero auf /neu (Leon 16.12.2026): derselbe Ablauf, aber nur rund ein Drittel des Wegs. data-hero="c" steht nur auf der /neu-Startseite.
    Die Rast-Marken sind dort aus (zogen beim Loslassen manchmal zurück); das Weiterlaufen bis zum Ende einer Stufe macht hero.js. Rechner unverändert. */
-@media (max-width:860px){html[data-hero="c"] .ablauf.laeuft{--lauf:.32}html[data-hero="c"] .ablauf .rast{display:none}}
+@media (max-width:860px){html[data-hero="c"] .ablauf.laeuft{--lauf:.32}html[data-hero="c"] .ablauf .rast{display:none}html[data-hero="c"] .k-jahre{--lauf:.45}}   /* Leon 17.12.: am Handy auch die Geschichte schneller (vorher .8) */
