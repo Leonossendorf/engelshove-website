@@ -64,6 +64,7 @@
 .gp-vier figure{margin:0}.gp-vier img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}.gp-vier figcaption{margin-top:8px;color:var(--hell-sacht);font-size:14px}
 @media (max-width:860px){.gp-vier{grid-template-columns:1fr 1fr}}
 .g-reihe p small{display:block;margin-top:12px;font-family:var(--schrift-text);font-stretch:100%;font-weight:400;font-size:15px;color:var(--hell-leise)}
+.gp-haus{color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:4px}.gp-haus::after{content:" →"}.gp-haus:hover{color:var(--licht);text-decoration-color:currentColor}
 .gal-filter{position:fixed;left:var(--gutter);top:calc(var(--leiste) + var(--kopfhoehe) + 10px);z-index:40;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - var(--gutter)*2)}
 .gal-filter button{min-height:34px;padding:0 12px;background:rgba(0,0,0,.45);border:1px solid rgba(243,242,239,.35);color:var(--hell);font:inherit;font-size:13px;cursor:pointer;backdrop-filter:blur(8px)}
 .gal-filter button:hover,.gal-filter button[aria-pressed="true"]{background:var(--licht);border-color:var(--licht);color:#000}

@@ -4,39 +4,37 @@
 
 Quelle: https://www.engelshove.de/haus-planen-lassen.html
 
-Schritt 01 von 15Entwurf · Skizze
-
 # Haus planen lassen: Es beginnt mit einem Strich.
 
 Am Anfang stehen ein Gespräch und eine Skizze. Wir hören zu, schauen uns das Grundstück an und zeichnen, bis die Idee für Ihr Haus steht.
 
-[Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)[Alle 15 Schritte](https://www.engelshove.de/neu/#aus-einer-hand)
+[Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)
 
 [Weiterlesen](https://www.engelshove.de/neu/haus-planen-lassen.html#mehr)
 
 **Entwurf**
 
-- [Skizze](https://www.engelshove.de/neu/haus-planen-lassen.html)
-- [Visualisierung](https://www.engelshove.de/neu/visualisierung-haus.html)
-- [Material](https://www.engelshove.de/neu/bemusterung.html)
+- [01 Skizze](https://www.engelshove.de/neu/haus-planen-lassen.html)
+- [02 Visualisierung](https://www.engelshove.de/neu/visualisierung-haus.html)
+- [03 Material](https://www.engelshove.de/neu/bemusterung.html)
 
 **Planen**
 
-- [Detailplanung](https://www.engelshove.de/neu/ausfuehrungsplanung-statik.html)
-- [Innenarchitektur](https://www.engelshove.de/neu/innenarchitektur.html)
-- [Möbel](https://www.engelshove.de/neu/einbaumoebel.html)
-- [Lichtkonzept](https://www.engelshove.de/neu/lichtplanung.html)
-- [Gartenkonzept](https://www.engelshove.de/neu/gartenplanung.html)
-- [Energiekonzept](https://www.engelshove.de/neu/energiekonzept-effizienzhaus.html)
-- [Beratung und Förderung](https://www.engelshove.de/neu/foerderung-neubau.html)
-- [Bauantrag](https://www.engelshove.de/neu/bauantrag.html)
+- [04 Detailplanung](https://www.engelshove.de/neu/ausfuehrungsplanung-statik.html)
+- [05 Innenarchitektur](https://www.engelshove.de/neu/innenarchitektur.html)
+- [06 Möbel](https://www.engelshove.de/neu/einbaumoebel.html)
+- [07 Lichtkonzept](https://www.engelshove.de/neu/lichtplanung.html)
+- [08 Gartenkonzept](https://www.engelshove.de/neu/gartenplanung.html)
+- [09 Energiekonzept](https://www.engelshove.de/neu/energiekonzept-effizienzhaus.html)
+- [10 Beratung und Förderung](https://www.engelshove.de/neu/foerderung-neubau.html)
+- [11 Bauantrag](https://www.engelshove.de/neu/bauantrag.html)
 
 **Bauen**
 
-- [Bauleitung](https://www.engelshove.de/neu/bauleitung.html)
-- [Rohbau](https://www.engelshove.de/neu/rohbau.html)
-- [Ausführung](https://www.engelshove.de/neu/hausbau-gewerke.html)
-- [Handwerk](https://www.engelshove.de/neu/klinkerfassade.html)
+- [12 Bauleitung](https://www.engelshove.de/neu/bauleitung.html)
+- [13 Rohbau](https://www.engelshove.de/neu/rohbau.html)
+- [14 Ausführung](https://www.engelshove.de/neu/hausbau-gewerke.html)
+- [15 Handwerk](https://www.engelshove.de/neu/klinkerfassade.html)
 
 2Termine bis zu Ihrem Entwurf mit Bildern und Kosten
 

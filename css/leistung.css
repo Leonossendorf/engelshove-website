@@ -2,17 +2,41 @@
 
 /* Leistungsseiten (15 Schritte), 15.12.2026 */
 .ls-wege{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:28px}
-.ls-strich{border-top:1px solid var(--haar);border-bottom:1px solid var(--haar);padding:20px var(--gutter);overflow-x:auto;scrollbar-width:none}
-.ls-strich::-webkit-scrollbar{display:none}
-.ls-strich>ol{display:flex;gap:28px;list-style:none;margin:0 auto;padding:0;max-width:var(--max);min-width:max-content}
-.ls-gr>b{display:block;margin-bottom:12px;color:var(--hell-sacht);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
-.ls-gr ol{display:flex;list-style:none;margin:0;padding:0}
-.ls-gr li a,.ls-leer{position:relative;display:block;padding:18px 16px 0 0;color:var(--hell-leise);font-size:13px;line-height:1.2;text-decoration:none;white-space:nowrap}
-.ls-gr li a::before,.ls-leer::before{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:var(--haar)}
-.ls-gr li i{position:absolute;left:0;top:1px;width:9px;height:9px;border:1px solid var(--hell-sacht);background:#000}
-.ls-gr li a:hover{color:var(--hell)}.ls-gr li a:hover i{border-color:var(--licht)}
-.ls-gr li[aria-current] a{color:var(--licht)}
-.ls-gr li[aria-current] i{width:22px;height:11px;top:0;background:var(--licht);border-color:var(--licht)}
+.ls-strich{border-bottom:1px solid var(--haar);padding:26px var(--gutter) 46px}
+.ls-strich>ol{display:flex;gap:clamp(14px,2.2vw,34px);list-style:none;margin:0 auto;padding:0;max-width:var(--max)}
+.ls-gr-3{flex:3}.ls-gr-8{flex:8}.ls-gr-4{flex:4}
+.ls-gr>b{display:block;margin-bottom:12px;color:var(--hell-sacht);font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.ls-gr ol{position:relative;display:flex;list-style:none;margin:0;padding:0}
+.ls-gr ol::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--haar)}
+.ls-gr li{position:relative;flex:1}
+.ls-gr li a,.ls-leer{position:relative;display:block;height:13px;text-decoration:none}
+.ls-gr li i{position:absolute;left:0;top:2px;width:9px;height:9px;border-radius:50%;border:1px solid var(--hell-sacht);background:#000;transition:transform .2s}
+.ls-gr li.ls-war i{background:var(--hell-sacht);border-color:var(--hell-sacht)}
+.ls-gr li.ls-ist i{top:-1px;left:-3px;width:15px;height:15px;background:var(--licht);border-color:var(--licht);box-shadow:0 0 0 5px rgba(0,0,0,1),0 0 0 6px var(--licht)}
+.ls-gr li span:not(.ls-leer){position:absolute;left:-4px;top:24px;white-space:nowrap;color:var(--hell);font-size:14px;line-height:1.2;opacity:0;pointer-events:none;transition:opacity .2s}
+.ls-gr li span em{font-style:normal;color:var(--hell-sacht);margin-right:.25em}
+.ls-gr li.ls-ist span{opacity:1;color:var(--licht)}
+.ls-gr li.ls-ist span em{color:var(--licht)}
+.ls-gr li.ls-r span:not(.ls-leer){left:auto;right:calc(100% - 13px)}
+.ls-gr li a:hover i,.ls-gr li a:focus-visible i{transform:scale(1.35);border-color:var(--licht)}
+.ls-strich:hover li.ls-ist span{opacity:.35}
+.ls-gr li a:hover span,.ls-gr li a:focus-visible span{opacity:1!important;z-index:2;background:#000;padding:2px 6px 2px 4px}
+/* Übersicht ohne aktiven Schritt (Ortsseiten): drei Spalten mit Nummern */
+.ls-uebersicht{padding-bottom:30px}
+.ls-uebersicht>ol{gap:clamp(24px,4vw,64px)}
+.ls-uebersicht .ls-gr-3,.ls-uebersicht .ls-gr-8,.ls-uebersicht .ls-gr-4{flex:1}
+.ls-uebersicht .ls-gr ol{display:block;border-top:1px solid var(--haar)}
+.ls-uebersicht .ls-gr ol::before{display:none}
+.ls-uebersicht .ls-gr li a,.ls-uebersicht .ls-leer{height:auto;padding:10px 0;border-bottom:1px solid var(--haar)}
+.ls-uebersicht .ls-gr li i{display:none}
+.ls-uebersicht .ls-gr li span:not(.ls-leer){position:static;opacity:1;font-size:16px;color:var(--hell)}
+.ls-uebersicht .ls-gr li a:hover span{color:var(--licht);background:none;padding:0}
+.ls-uebersicht .ls-gr li.ls-r span:not(.ls-leer){right:auto}
+.ls-uebersicht.ls-strich:hover li span{opacity:1}
+@media (max-width:860px){.ls-strich{padding:20px var(--gutter) 40px}.ls-strich>ol{gap:10px}.ls-gr>b{font-size:10px;letter-spacing:.12em}
+ .ls-gr li span:not(.ls-leer){font-size:13px}.ls-gr li:not(.ls-ist) span{display:none}
+ .ls-gr li.ls-ist{position:static}.ls-gr li.ls-ist span{left:0;right:auto}
+ .ls-uebersicht>ol{flex-direction:column;gap:22px}.ls-uebersicht .ls-gr li span{display:inline!important}}
 .ls-ab .wrap{display:grid;gap:clamp(24px,4vw,72px);align-items:center}
 .ls-mit .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .ls-um .ls-fig{order:-1}
