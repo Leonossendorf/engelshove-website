@@ -56,9 +56,9 @@ Oberhausen
 
 **Raum für Wohnen und Wellness** EinfamilienhausWeiße Kuben über dunklem Klinker, Pool und Wellness im Erdgeschoss.
 
-Osnabrück
+Osnabrück · 2 Projekte
 
-**Architektur mit klarer Linie** Einfamilienhaus337 m² für eine vierköpfige Familie, nahezu energieautark.
+**Architektur mit klarer Linie** Einfamilienhaus337 m² für eine vierköpfige Familie, nahezu energieautark.[**Mit der Umgebung im Dialog** EinfamilienhausGestaffelte Baukörper, rundes Oberlicht, ein Garten in weichen Formen.](https://www.engelshove.de/projekt-lichtband.html)
 
 Hannover
 
@@ -92,7 +92,7 @@ Aus einem Bestandshaus wurde ein neues Haus.
 
 Zum Projekt](https://www.engelshove.de/projekt-bergisch.html)[
 
-EinfamilienhausCube 04|26
+EinfamilienhausOsnabrückCube 04|26
 
 ### Mit der Umgebung im Dialog
 

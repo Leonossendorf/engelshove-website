@@ -1,4 +1,4 @@
-# Mit der Umgebung im Dialog: Einfamilienhaus – Engelshove Bau
+# Mit der Umgebung im Dialog: Einfamilienhaus in Osnabrück – Engelshove Bau
 
 > Einfamilienhaus auf rund 1.700 m² Grund: gestaffelte Baukörper, naturfarbene Ziegel, Lamellen aus Aluminium, rundes Oberlicht. Titel der Cube Düsseldorf 04|26.
 

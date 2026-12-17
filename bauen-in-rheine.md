@@ -8,13 +8,13 @@ Bauen in RheineRund 9 Minuten von unserem Büro in Neuenkirchen
 
 # Architektin und Bauunternehmen für Rheine: Ihr Haus in Rheine. Geplant und gebaut von nebenan.
 
-Unser Büro liegt in Neuenkirchen, direkt an der Stadtgrenze. In Rheine und Mesum haben wir Häuser, eine Praxis und einen Friseursalon gebaut. Entwurf, Planung und Bau kommen bei uns aus einer Hand.
+Unser Büro liegt in Neuenkirchen, direkt an der Stadtgrenze. In Rheine und Mesum haben wir rund 80 Häuser gebaut, dazu eine Praxis und einen Friseursalon. Entwurf, Planung und Bau kommen bei uns aus einer Hand.
 
 [Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)[Projekte in der Nähe](https://www.engelshove.de/neu/bauen-in-rheine.html#projekte)
 
 [Weiterlesen](https://www.engelshove.de/neu/bauen-in-rheine.html#projekte)
 
-5Einfamilienhäuser in Rheine und Mesum
+80Häuser in Rheine und Mesum, rund gerechnet
 
 2Gewerbeprojekte: eine Praxis und ein Friseursalon
 
@@ -50,7 +50,7 @@ Umbau eines Friseursalons im Erdgeschoss eines Klinkerhauses: neue Schaufensterf
 
 - **Perfekt ausbalanciert** Ein Wohnhaus nahe der Ems auf schmalem Grundstück: hellgrauer Langformat-Klinker, länglicher Pool, vierköpfige Familie. Fertig 2018.[Bericht im Cube Magazin](https://www.cube-magazin.de/artikel/engelshove-architekten-arnt-haug-fotografie-zweigeschossig-flachdach-panoramafenster-ziegel-nachhaltigkeit/) · [Schüco-Referenz](https://www.schueco.com/de/architekten/referenzen/wohnhaus-3760)
 
-Dazu kommen weitere Einfamilienhäuser in Rheine und in Mesum. Die Häuser sind bewohnt, deshalb zeigen wir sie hier nicht. Im persönlichen Gespräch zeigen wir Ihnen gern Fotos aus unseren Projekten. [Termin anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)
+Dazu kommen viele weitere Häuser in Rheine und Mesum. Sie sind bewohnt, deshalb zeigen wir sie hier nicht. Im persönlichen Gespräch zeigen wir Ihnen gern Fotos aus unseren Projekten. [Termin anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)
 
 Warum Engelshove
 
@@ -62,7 +62,7 @@ Von der Dieselstraße in Neuenkirchen ist man in wenigen Minuten auf jeder Baust
 
 **Wir kennen die Gegend**
 
-Ems-Nähe, Neubaugebiete am Stadtrand, alte Siedlungen mit engen Grundstücken: Wir haben in Rheine schon unter vielen Bedingungen gebaut.
+Ems-Nähe, Neubaugebiete am Stadtrand, alte Siedlungen mit engen Grundstücken: Rund 80 Häuser in Rheine haben wir schon unter ganz verschiedenen Bedingungen gebaut.
 
 **Ein Ansprechpartner**
 
@@ -134,19 +134,7 @@ Häufige Fragen
 
 ### Bauen Sie auch in Mesum, Elte und Hauenhorst?
 
-Ja. Wir bauen in allen Stadtteilen von Rheine. In Mesum steht bereits ein Haus von uns.
-
-### Wo gibt es Baugebiete in Osnabrück?
-
-Zum Beispiel das Landwehrviertel in Atter, die Steiniger Heide in Voxtrup und Edinghausen am Westerberg. Grundstücke vermarkten dort meist Projektentwickler (Stand Dezember 2026).
-
-### Darf man in Münster noch ein Einfamilienhaus bauen?
-
-Ja. Freistehende Einfamilienhäuser sind nicht verboten, in neuen städtischen Baugebieten liegt der Schwerpunkt aber auf Doppel- und Reihenhäusern. Auf eigenen Grundstücken und im Umland ist das freistehende Haus weiter üblich.
-
-### Wie hoch ist der Bodenrichtwert in Münster?
-
-Für freistehende Ein- und Zweifamilienhäuser liegt er zwischen 510 und 1.190 Euro je Quadratmeter, je nach Lage (amtliche Werte zum 1. Januar 2026).
+Ja. Wir bauen in allen Stadtteilen von Rheine. Auch in Mesum stehen schon Häuser von uns.
 
 ### Wo gibt es Neubaugebiete in Rheine?
 
@@ -156,9 +144,9 @@ Städtische Grundstücke gibt es derzeit noch in der Eschendorfer Aue. Im Osten 
 
 Für freistehende Ein- und Zweifamilienhäuser liegt er zwischen 150 und 420 Euro je Quadratmeter, je nach Lage (amtliche Werte zum 1. Januar 2026).
 
-### Kann ich Häuser von Ihnen in Rheine ansehen?
+### Wie viele Häuser haben Sie in Rheine gebaut?
 
-Ja. Auf Wunsch fahren wir mit Ihnen einige Häuser in Rheine und Umgebung von außen ab. Im Büro in Neuenkirchen zeigen wir Ihnen Fotos aus hunderten Projekten.
+Rund 80, in Rheine und Mesum. Dazu kommen Gewerbebauten wie eine orthopädische Praxis und ein Friseursalon. Fotos aus unseren Projekten zeigen wir Ihnen gern im persönlichen Gespräch.
 
 ### Was kostet das erste Gespräch?
 
