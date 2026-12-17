@@ -14,7 +14,7 @@ Unser Büro liegt in Neuenkirchen, direkt an der Stadtgrenze. In Rheine und Mesu
 
 [Weiterlesen](https://www.engelshove.de/neu/bauen-in-rheine.html#projekte)
 
-80Häuser in Rheine und Mesum, rund gerechnet
+80+Häuser in Rheine und Mesum
 
 2Gewerbeprojekte: eine Praxis und ein Friseursalon
 
