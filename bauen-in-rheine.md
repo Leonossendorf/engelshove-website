@@ -8,7 +8,7 @@ Bauen in RheineRund 9 Minuten von unserem Büro in Neuenkirchen
 
 # Architektin und Bauunternehmen für Rheine: Ihr Haus in Rheine. Geplant und gebaut von nebenan.
 
-Unser Büro liegt in Neuenkirchen, direkt an der Stadtgrenze. In Rheine und Mesum haben wir rund 80 Häuser gebaut, dazu eine Praxis und einen Friseursalon. Entwurf, Planung und Bau kommen bei uns aus einer Hand.
+Unser Büro liegt in Neuenkirchen, direkt an der Stadtgrenze. In Rheine und Mesum haben wir mehr als 80 Häuser gebaut, dazu eine Praxis und einen Friseursalon. Entwurf, Planung und Bau kommen bei uns aus einer Hand.
 
 [Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)[Projekte in der Nähe](https://www.engelshove.de/neu/bauen-in-rheine.html#projekte)
 
@@ -62,7 +62,7 @@ Von der Dieselstraße in Neuenkirchen ist man in wenigen Minuten auf jeder Baust
 
 **Wir kennen die Gegend**
 
-Ems-Nähe, Neubaugebiete am Stadtrand, alte Siedlungen mit engen Grundstücken: Rund 80 Häuser in Rheine haben wir schon unter ganz verschiedenen Bedingungen gebaut.
+Ems-Nähe, Neubaugebiete am Stadtrand, alte Siedlungen mit engen Grundstücken: Mehr als 80 Häuser in Rheine haben wir schon unter ganz verschiedenen Bedingungen gebaut.
 
 **Ein Ansprechpartner**
 
@@ -146,7 +146,7 @@ Für freistehende Ein- und Zweifamilienhäuser liegt er zwischen 150 und 420 Eur
 
 ### Wie viele Häuser haben Sie in Rheine gebaut?
 
-Rund 80, in Rheine und Mesum. Dazu kommen Gewerbebauten wie eine orthopädische Praxis und ein Friseursalon. Fotos aus unseren Projekten zeigen wir Ihnen gern im persönlichen Gespräch.
+Mehr als 80, in Rheine und Mesum. Dazu kommen Gewerbebauten wie eine orthopädische Praxis und ein Friseursalon. Fotos aus unseren Projekten zeigen wir Ihnen gern im persönlichen Gespräch.
 
 ### Was kostet das erste Gespräch?
 
