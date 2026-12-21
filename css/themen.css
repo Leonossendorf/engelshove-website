@@ -4,7 +4,7 @@
 .kopf.po-kopf{padding:clamp(26px,3.4vw,52px) 0 clamp(16px,2vw,28px)}.kopf.po-kopf h1{max-width:none;font-size:clamp(28px,3.3vw,52px);margin-bottom:.35em}.po-kopf .lead{margin:0;font-size:clamp(16px,1.3vw,19px)}
 section.abschnitt.po-karte{padding-top:0;background:#000}
 .ok .sat-pkt{font:inherit;z-index:1}.ok .sat-pkt:hover,.ok .sat-pkt[aria-pressed="true"]{z-index:3}
-.ok .sat-pkt span{display:block;padding:6px 10px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(8,8,8,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:var(--hell);font-family:var(--schrift-text);font-size:13px;font-weight:450;letter-spacing:.02em;line-height:1;text-shadow:none;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.ok .sat-pkt span{display:block;padding:6px 10px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(8,8,8,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:var(--hell);font-family:var(--schrift-text);font-size:13px;font-weight:450;letter-spacing:.02em;line-height:1;text-shadow:none;pointer-events:auto;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
 .ok .sat-pkt.rechts span{left:31px}.ok .sat-pkt.links span{right:31px}
 .ok .sat-pkt.oben span{left:50%;top:auto;bottom:33px;transform:translateX(-50%)}.ok .sat-pkt.unten span{left:50%;top:33px;transform:translateX(-50%)}
 .ok .sat-pkt:hover span{border-color:rgba(255,255,255,.5)}
