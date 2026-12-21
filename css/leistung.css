@@ -87,6 +87,8 @@
 .ls-paar img{display:block;width:100%;object-fit:cover;background:#111}
 .ls-p-strich img{aspect-ratio:4/3;object-position:50% 30%}
 .ls-p-stein img{aspect-ratio:3/2}
+@media (min-width:861px){.ls-paar .wrap:has(.ls-p-hoch){grid-template-columns:minmax(0,30fr) clamp(40px,6vw,90px) minmax(0,62fr)}}
+.ls-p-hoch img{aspect-ratio:auto;object-fit:contain;background:#fff}
 .ls-paar figcaption{margin-top:14px;color:var(--hell-leise);font-size:16px;line-height:1.4}
 .ls-paar figcaption b{display:block;margin-bottom:4px;color:var(--licht);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
 .ls-p-pfeil{position:relative;display:block;height:1px;margin:0 clamp(8px,1.2vw,18px) 60px;background:var(--hell-sacht)}
