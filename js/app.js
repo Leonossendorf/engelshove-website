@@ -41,7 +41,7 @@
     var knoepfe = sat.querySelectorAll(".sat-pkt,.sat-weit"), orte = sat.querySelectorAll(".sat-ort");
     knoepfe.forEach(function (b) {
       var waehlen = function () {
-        knoepfe.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        knoepfe.forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.ort === b.dataset.ort ? "true" : "false"); });
         orte.forEach(function (o) { o.hidden = o.dataset.ort !== b.dataset.ort; });
       };
       b.addEventListener("click", waehlen); b.addEventListener("mouseenter", waehlen);
