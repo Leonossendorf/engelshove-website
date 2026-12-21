@@ -158,7 +158,7 @@ Beides unter einem Dach: Anja Engelshove ist Diplom-Ingenieurin und Architektin,
 
 Auch in der Nähe
 
-- [Bauen in**Greven** ](https://www.engelshove.de/neu/bauen-in-greven.html)
+- [Bauen in**Greven** ](https://www.engelshove.de/bauen-in-greven.html)
 - [Bauen in**Emsdetten** ](https://www.engelshove.de/bauen-in-emsdetten.html)
 - [Bauen in**Rheine** ](https://www.engelshove.de/bauen-in-rheine.html)
 - [Bauen in**Osnabrück** ](https://www.engelshove.de/bauen-in-osnabrueck.html)

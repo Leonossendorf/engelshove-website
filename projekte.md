@@ -186,7 +186,7 @@ Flache Anbauten aus grauem Klinker umschließen einen Hof.
 
 [
 
-EinfamilienhausSteinfurtHeinze
+EinfamilienhausSteinfurt
 
 ### Architektur mit fließenden Übergängen
 
@@ -196,7 +196,7 @@ Große Schiebetüren verbinden Wohnraum und Terrasse.
 
 [
 
-GewerbebauOer-ErkenschwickHeinze
+GewerbebauOer-Erkenschwick
 
 ### Wohn- und Geschäftshaus in Oer-Erkenschwick
 

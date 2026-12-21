@@ -155,7 +155,7 @@ Auch in der Nähe
 - [Bauen in**Rheine** ](https://www.engelshove.de/bauen-in-rheine.html)
 - [Bauen in**Münster** ](https://www.engelshove.de/bauen-in-muenster.html)
 - [Bauen in**Emsdetten** ](https://www.engelshove.de/bauen-in-emsdetten.html)
-- [Bauen in**Greven** ](https://www.engelshove.de/neu/bauen-in-greven.html)
+- [Bauen in**Greven** ](https://www.engelshove.de/bauen-in-greven.html)
 
 Ihr Haus.
 
