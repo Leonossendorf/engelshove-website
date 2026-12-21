@@ -8,7 +8,7 @@ Umbau und Modernisierung
 
 # Umbau, Sanierung und Modernisierung: Vom Vorher zum Nachher.
 
-Aus einem Bestandshaus wird ein neues Haus. Wir planen den Umbau und bauen ihn mit eigenen Leuten, auch im bewohnten Bestand.
+Aus einem Bestandshaus wird ein neues Haus. Wir planen den Umbau und bauen ihn mit eigenen Leuten.
 
 Ziehen Sie den Regler in jedem Bild nach links oder rechts.
 
@@ -78,7 +78,7 @@ Sie sehen den Umbau in Bildern, bevor er beginnt, und bekommen eine Aufstellung 
 
 ### Planung und Bau
 
-Bauantrag, Statik und Ausschreibung kommen aus unserem Büro. Unsere Maurer und Bauleiter bauen, auch im bewohnten Haus.
+Bauantrag, Statik und Ausschreibung kommen aus unserem Büro. Unsere Maurer und Bauleiter bauen.
 
 Weitere Umbauten
 
@@ -97,19 +97,19 @@ Unser Büro liegt in Neuenkirchen bei Rheine. Von hier aus planen und bauen wir 
 
 ### Kreis Steinfurt
 
-Neuenkirchen, Rheine, Wettringen, Ochtrup, Steinfurt, Emsdetten, Greven, Hörstel, Ibbenbüren und Mettingen.
+Neuenkirchen, Rheine und Mesum, Emsdetten, Greven, Steinfurt und Recke.
 
 ### Münsterland
 
-Münster, Altenberge, Coesfeld, Gronau, Ahaus und Vreden.
+Münster und Altenberge, Coesfeld, Ascheberg, Gronau und Vreden.
 
-### Emsland und Grafschaft Bentheim
+### Grafschaft Bentheim und Osnabrück
 
-Salzbergen, Spelle, Emsbüren und Lingen, Schüttorf, Bad Bentheim und Nordhorn.
+Schüttorf und die Grafschaft Bentheim, Osnabrück und Hasbergen.
 
 ### Darüber hinaus
 
-Osnabrück und Hasbergen, Essen, Oberhausen und Düsseldorf, Oldenburg und Hannover.
+Essen und Oberhausen, Oer-Erkenschwick, das Bergische Land, Oldenburg, das Ammerland und Hannover.
 
 Mehr zu einzelnen Orten
 
@@ -142,17 +142,13 @@ Ja. In Oer-Erkenschwick haben wir ein Ärztehaus energetisch saniert: bessere D�
 
 [Gewerbebauten ansehen](https://www.engelshove.de/gewerbebau.html)
 
-### Planen Sie auch einen Anbau oder eine Aufstockung?
+### Planen Sie auch einen Anbau?
 
-Ja. Bei einer Modernisierung in Coesfeld umschließen neue flache Anbauten aus grauem Klinker einen Innenhof. Ob ein Anbau oder eine Aufstockung bei Ihrem Haus möglich ist, hängt von Statik und Baurecht ab. Das prüfen wir nach der Besichtigung.
+Ja. Bei einer Modernisierung in Coesfeld umschließen neue flache Anbauten aus grauem Klinker einen Innenhof. Ob ein Anbau bei Ihrem Haus möglich ist, hängt von Statik und Baurecht ab. Das prüfen wir nach der Besichtigung.
 
 ### Umbauen oder abreißen und neu bauen?
 
 Das hängt von Bausubstanz, Grundriss und Baurecht ab. Wir haben beides gemacht: Im Bergischen Land wurde aus einem Bestandshaus am Hang ein neues Haus, in Osnabrück ersetzte ein Neubau ein Haus aus den 1960er-Jahren. Nach der Besichtigung sagen wir Ihnen, was wir empfehlen.
-
-### Kann ich während des Umbaus im Haus wohnen bleiben?
-
-Wir bauen auch im bewohnten Bestand. Ob das bei Ihrem Umbau sinnvoll ist, besprechen wir bei der Besichtigung.
 
 ### Wo übernehmen Sie Umbauten und Sanierungen?
 

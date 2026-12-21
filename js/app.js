@@ -282,7 +282,10 @@
   // Aktuelle Seite im Menü
   var pfad = location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".nav a").forEach(function (a) {
-    if ((a.getAttribute("href") || "").split("#")[0] === pfad) a.setAttribute("aria-current", "page");
+    // Sprungmarken (Team auf der Startseite) nie als aktuelle Seite markieren (Leon 21.12.); /neu-Links über den letzten Pfadteil vergleichen
+    var h = a.getAttribute("href") || "";
+    if (h.indexOf("#") > -1) return;
+    if ((h.split("?")[0].split("/").pop() || "index.html") === pfad) a.setAttribute("aria-current", "page");
   });
 })();
 

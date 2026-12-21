@@ -58,11 +58,11 @@ Das bauen wir am häufigsten. Allein in Rheine und Mesum stehen mehr als 80 Häu
 
 ### Haus mit zwei Wohnungen
 
-Bei einem Haus südlich von Münster lassen sich Erd- und Obergeschoss später als eigene Wohnungen trennen. So wächst das Haus mit der Familie.
+Bei einem Haus südlich von Münster lassen sich Erd- und Obergeschoss als abgeschlossene Wohnungen teilen. So wächst das Haus mit der Familie.
 
 ### Mehrfamilienhaus
 
-In Emsdetten steht ein dreigeschossiges Mehrfamilienhaus von uns: hellgrauer Klinker, auskragende Balkone, oben ein Staffelgeschoss mit Dachterrasse.
+In Emsdetten steht ein Mehrfamilienhaus aus Klinker von uns. Auch hier kommen Entwurf, Rohbau und Bauleitung aus einer Hand.
 
 ### Effizienzhaus 40 und Passivhaus
 
@@ -80,19 +80,19 @@ Unser Büro liegt in Neuenkirchen bei Rheine. Von hier aus planen und bauen wir 
 
 ### Kreis Steinfurt
 
-Neuenkirchen, Rheine, Wettringen, Ochtrup, Steinfurt, Emsdetten, Greven, Hörstel, Ibbenbüren und Mettingen.
+Neuenkirchen, Rheine und Mesum, Emsdetten, Greven, Steinfurt und Recke.
 
 ### Münsterland
 
-Münster, Altenberge, Coesfeld, Gronau, Ahaus und Vreden.
+Münster und Altenberge, Coesfeld, Ascheberg, Gronau und Vreden.
 
-### Emsland und Grafschaft Bentheim
+### Grafschaft Bentheim und Osnabrück
 
-Salzbergen, Spelle, Emsbüren und Lingen, Schüttorf, Bad Bentheim und Nordhorn.
+Schüttorf und die Grafschaft Bentheim, Osnabrück und Hasbergen.
 
 ### Darüber hinaus
 
-Osnabrück und Hasbergen, Essen, Oberhausen und Düsseldorf, Oldenburg und Hannover.
+Essen und Oberhausen, Oer-Erkenschwick, das Bergische Land, Oldenburg, das Ammerland und Hannover.
 
 Mehr zu einzelnen Orten
 
@@ -121,7 +121,7 @@ Ja, Stein auf Stein. Den Rohbau machen wir selbst, mit eigenen Polieren und Maur
 
 ### Brauche ich einen eigenen Architekten?
 
-Nein. Entwurf, Innenarchitektur, Statik und Bauantrag kommen aus unserem eigenen Büro. Anja Engelshove ist Diplom-Ingenieurin und Architektin, zum Planungsteam gehören weitere Architektinnen und Bauingenieure.
+Nein. Entwurf, Innenarchitektur, Statik und Bauantrag kommen aus unserem eigenen Büro. Anja Engelshove ist Diplom-Ingenieurin und Architektin, Jochen Engelshove Diplom-Bauingenieur.
 
 ### Wie schnell sehe ich meinen Entwurf?
 
@@ -131,7 +131,7 @@ Nach zwei Terminen. Im ersten hören wir zu, er ist unverbindlich und kostenfrei
 
 ### Bauen Sie auch Mehrfamilienhäuser und Häuser mit Einliegerwohnung?
 
-Ja. In Emsdetten steht ein dreigeschossiges Mehrfamilienhaus aus Klinker von uns. Bei einem Haus südlich von Münster lassen sich Erd- und Obergeschoss später als zwei Wohnungen trennen. Jedes Haus entwerfen wir einzeln, auch als Bungalow auf einer Ebene.
+Ja. In Emsdetten steht ein Mehrfamilienhaus von uns. Bei einem Haus südlich von Münster lassen sich Erd- und Obergeschoss als abgeschlossene Wohnungen teilen. Jedes Haus entwerfen wir einzeln.
 
 ### Welchen Energiestandard erreichen Ihre Häuser?
 

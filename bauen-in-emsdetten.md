@@ -128,9 +128,9 @@ Im Wohnbaugebiet Silberweg West vergibt die Stadt rund 25 Grundstücke nach Punk
 
 Für freistehende Ein- und Zweifamilienhäuser liegt er zwischen 260 und 480 Euro je Quadratmeter, je nach Lage (amtliche Werte zum 1. Januar 2026).
 
-### Bauen Sie auch Häuser mit Einliegerwohnung?
+### Bauen Sie auch Häuser mit mehreren Wohnungen?
 
-Ja. In Emsdetten steht ein Haus mit zwei Wohnungen von uns. Ob und wie das auf Ihrem Grundstück geht, klären wir im ersten Gespräch.
+Ja. In Emsdetten steht ein Mehrfamilienhaus von uns. Ob und wie das auf Ihrem Grundstück geht, klären wir im ersten Gespräch.
 
 ### Übernehmen Sie auch Umbau, Sanierung und Anbau in Emsdetten?
 

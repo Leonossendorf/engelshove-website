@@ -1,6 +1,6 @@
 # Architektin für Essen, Oberhausen, Düsseldorf – Engelshove
 
-> Architektur und Baufirma in einem: Engelshove plant und baut Häuser in Essen, Oberhausen, Mülheim und Düsseldorf. Mehr als 15 stehen schon an Rhein und Ruhr.
+> Architektur und Baufirma in einem: Engelshove plant und baut Häuser an Rhein und Ruhr, für Essen, Oberhausen und Düsseldorf. Mehr als 15 stehen schon dort, unter anderem in Essen und Oberhausen.
 
 Quelle: https://www.engelshove.de/bauen-an-rhein-und-ruhr.html
 

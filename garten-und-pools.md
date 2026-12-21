@@ -10,72 +10,49 @@ Garten und Pools
 
 Terrasse, Pool, Wege und Bepflanzung planen wir auf Wunsch gleich mit. Dann passt draußen zu drinnen: dieselben Linien, dasselbe Licht, dieselbe Sorgfalt.
 
+[Pool und Garten planen](https://www.engelshove.de/garten-und-pools.html#planen)[Häufige Fragen](https://www.engelshove.de/garten-und-pools.html#fragen)
+
 Wasser
 
-01 / 08Wasser und Holz, gerahmt vom Haus.[Neues Leben am Hang](https://www.engelshove.de/projekt-bergisch.html)
+## Pools, die zum Haus gehören.
 
-02 / 08Ein Deck, zwei Liegen, geschnittene Bäume.[Architektur mit klarer Linie](https://www.engelshove.de/projekte.html#p-osnabrueck)
+Tippen Sie auf ein Bild, um es groß zu sehen. [Direkt zur Planung](https://www.engelshove.de/garten-und-pools.html#planen)
 
-03 / 08Terrasse in Stufen, der Pool auf halber Höhe.[Offen zum Garten](https://www.engelshove.de/projekt-rheine.html)
+**Wasser und Holz, gerahmt vom Haus.** [Neues Leben am Hang](https://www.engelshove.de/projekt-bergisch.html)
 
-04 / 08Ein langer Pool im Rasen, dahinter leuchtet das Haus.Essen
+**Ein Deck, zwei Liegen, geschnittene Bäume.** [Architektur mit klarer Linie](https://www.engelshove.de/projekte.html#p-osnabrueck)
 
-05 / 08Der Pool grenzt direkt an die Terrasse.[Schönheit am Hang](https://www.engelshove.de/projekt-lamellen.html)
+**Ein langer Pool im Rasen, dahinter leuchtet das Haus.** [Essen](https://www.engelshove.de/bauen-an-rhein-und-ruhr.html)
 
-06 / 08Am Abend leuchtet das Wasser vor dem Klinkergiebel.[Klassiker am Wasser](https://www.engelshove.de/projekt-klinker.html)
+**Am Abend leuchtet das Wasser vor dem Klinkergiebel.** [Klassiker am Wasser](https://www.engelshove.de/projekt-klinker.html)
 
-07 / 08Der Pool als Verlängerung des Wohnraums.[Raum für Wohnen und Wellness](https://www.engelshove.de/projekte.html#p-oberhausen)
+**Der Pool grenzt direkt an die Terrasse.** [Schönheit am Hang](https://www.engelshove.de/projekt-lamellen.html)
 
-08 / 08Trittsteine führen durch die Stauden ans Wasser.[Der Giebel im Wasser](https://www.engelshove.de/projekte.html#p-bentheim)
+**Terrasse in Stufen, der Pool auf halber Höhe.** [Offen zum Garten](https://www.engelshove.de/projekt-rheine.html)
 
-Von oben
+**Der Pool als Verlängerung des Wohnraums.** [Raum für Wohnen und Wellness](https://www.engelshove.de/projekte.html#p-oberhausen)
 
-## Haus, Terrasse, Wasser und Grün als ein Plan.
-
-Aus der Luft sieht man, wie Haus und Garten zusammen entworfen sind.
-
-[Offen zum Garten](https://www.engelshove.de/projekt-rheine.html)
-
-[Neues Leben am Hang](https://www.engelshove.de/projekt-bergisch.html)
-
-[Klassiker am Wasser](https://www.engelshove.de/projekt-klinker.html)
-
-[Schönheit am Hang](https://www.engelshove.de/projekt-lamellen.html)
-
-[Architektur mit klarer Linie](https://www.engelshove.de/projekte.html#p-osnabrueck)
-
-Am Abend
-
-## Wenn das Licht angeht.
-
-- **[Schönheit am Hang](https://www.engelshove.de/projekt-lamellen.html)** Beleuchtetes Satteldachhaus in der Dämmerung mit Pool und Holzdeck
-- **[Architektur mit fließenden Übergängen](https://www.engelshove.de/projekte.html#p-steinfurt)** Beleuchtete Gartenseite mit auskragendem Obergeschoss, Holzdeck und Rasen in der Dämmerung
+**Ein Whirlpool, eingelassen ins Holzdeck.** [Architektur mit fließenden Übergängen](https://www.engelshove.de/projekte.html#p-steinfurt)
 
 Terrassen, Wege, Beete
 
 ## Draußen weiterwohnen.
 
-Tippen Sie auf ein Bild, um es groß zu sehen.
-
-**Geschwungene Beete vor geraden Linien.** [Mit der Umgebung im Dialog](https://www.engelshove.de/projekt-lichtband.html)
+**Trittsteine führen durch die Stauden zum Teich.** [Der Giebel im Wasser](https://www.engelshove.de/projekte.html#p-bentheim)
 
 **Ein Holzsteg durch Rosen und Stauden.** [Unter Reet](https://www.engelshove.de/projekt-ammerland.html)
 
-**Überdacht sitzen, mit Blick in den Garten.** Greven
+**Geschwungene Beete vor geraden Linien.** [Mit der Umgebung im Dialog](https://www.engelshove.de/projekt-lichtband.html)
 
-**Trittplatten führen durch den Innenhof.** [Wohnen um den Innenhof](https://www.engelshove.de/projekte.html#p-coesfeld)
-
-**Hortensien unter dem runden Oberlicht.** [Mit der Umgebung im Dialog](https://www.engelshove.de/projekt-lichtband.html)
-
-**Ein Whirlpool, eingelassen ins Holzdeck.** [Architektur mit fließenden Übergängen](https://www.engelshove.de/projekte.html#p-steinfurt)
-
-**Wiese bis ans Haus.** [Landrefugium im Münsterland](https://www.engelshove.de/projekte.html#p-muenster)
+**Wenn das Licht angeht, gehört der Garten zum Wohnzimmer.** [Schönheit am Hang](https://www.engelshove.de/projekt-lamellen.html)
 
 **Spalierbäume als Sichtschutz.** [Sichtachsen des Wohlfühlens](https://www.engelshove.de/projekte.html#p-vreden)
 
-**Ein Gründach vor dem Fenster.** Osnabrück
+**Trittplatten führen durch den Innenhof.** [Wohnen um den Innenhof](https://www.engelshove.de/projekte.html#p-coesfeld)
 
 **Die Terrasse als Wohnzimmer im Freien.** [Maßgeschneidertes Zuhause](https://www.engelshove.de/projekte.html#p-ascheberg)
+
+**Rasen, Hortensien und die Terrasse am Abend.** [Architektur mit fließenden Übergängen](https://www.engelshove.de/projekte.html#p-steinfurt)
 
 [Alle Bilder ansehen](https://www.engelshove.de/galerie.html)[Zu den Projekten](https://www.engelshove.de/projekte.html)
 
@@ -131,7 +108,7 @@ Zu einem fertigen Haus gehören sie dazu: Zufahrt, Wege, Terrasse, Einfriedung u
 
 Ihr Garten.
 
-Haus und Garten zusammen planen? Erzählen Sie uns, was Sie vorhaben.
+Erzählen Sie uns, was Sie vorhaben. Alles Weitere besprechen wir persönlich.
 
 [Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)
 

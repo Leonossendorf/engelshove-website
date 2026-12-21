@@ -61,19 +61,19 @@ Unser Büro liegt in Neuenkirchen bei Rheine. Von hier aus planen und bauen wir 
 
 ### Kreis Steinfurt
 
-Neuenkirchen, Rheine, Wettringen, Ochtrup, Steinfurt, Emsdetten, Greven, Hörstel, Ibbenbüren und Mettingen.
+Neuenkirchen, Rheine und Mesum, Emsdetten, Greven, Steinfurt und Recke.
 
 ### Münsterland
 
-Münster, Altenberge, Coesfeld, Gronau, Ahaus und Vreden.
+Münster und Altenberge, Coesfeld, Ascheberg, Gronau und Vreden.
 
-### Emsland und Grafschaft Bentheim
+### Grafschaft Bentheim und Osnabrück
 
-Salzbergen, Spelle, Emsbüren und Lingen, Schüttorf, Bad Bentheim und Nordhorn.
+Schüttorf und die Grafschaft Bentheim, Osnabrück und Hasbergen.
 
 ### Darüber hinaus
 
-Osnabrück und Hasbergen, Essen, Oberhausen und Düsseldorf, Oldenburg und Hannover.
+Essen und Oberhausen, Oer-Erkenschwick, das Bergische Land, Oldenburg, das Ammerland und Hannover.
 
 Mehr zu einzelnen Orten
 
