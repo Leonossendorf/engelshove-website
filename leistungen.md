@@ -1,19 +1,49 @@
-# Hausbau aus einer Hand im Kreis Steinfurt – Engelshove Bau
+# Architektur, Rohbau, Bauleitung aus einer Hand – Engelshove
 
-> Wohnhaus, Umbau, Gewerbebau, Garten und Pool: Engelshove Bau aus Neuenkirchen bei Rheine plant und baut aus einer Hand. Mit Antworten auf häufige Fragen.
+> Architektur, Statik, Bauantrag, Rohbau und Bauleitung aus einer Hand: Bauunternehmen mit eigener Architektin in Neuenkirchen bei Rheine, Kreis Steinfurt.
 
 Quelle: https://www.engelshove.de/leistungen.html
 
 Leistungen
 
-# Planen und bauen aus einer Hand.
+# Architektur, Rohbau und Bauleitung: Planen und bauen aus einer Hand.
 
 Unser Leistungsschwerpunkt ist die individuelle Planung und Ausführung von Wohnhäusern, bei Neubauten wie bei Umbauten: vom ersten Entwurf über Visualisierung, Statik und Bauantrag bis zur Fertigstellung des Hauses. Auch bei Büro-, Hallen- und Praxisgebäuden steht die Individualität des Unternehmens an erster Stelle.
 
-- [**Wohnhaus** Modern, Landhaus oder Klinker mit Satteldach: Beispiele nach Stil](https://www.engelshove.de/wohnhaus.html)
-- [**Umbau** Modernisierung im Bestand, vom Vorher zum Nachher](https://www.engelshove.de/umbau.html)
-- [**Gewerbebau** Firmensitz, Büro, Praxis, Wohn- und Geschäftshaus](https://www.engelshove.de/gewerbebau.html)
-- [**Garten und Pools** Terrasse, Wasser und Grün, mit dem Haus zusammen geplant](https://www.engelshove.de/garten-und-pools.html)
+- [**Wohnhaus** Haus bauen, massiv und aus einer Hand: Beispiele nach Stil](https://www.engelshove.de/wohnhaus.html)
+- [**Umbau** Umbau, Sanierung und Anbau, vom Vorher zum Nachher](https://www.engelshove.de/umbau.html)
+- [**Gewerbebau** Firmensitz, Büro, Halle, Praxis, Wohn- und Geschäftshaus](https://www.engelshove.de/gewerbebau.html)
+- [**Garten und Pools** Pool, Terrasse und Grün, mit dem Haus zusammen geplant](https://www.engelshove.de/garten-und-pools.html)
+
+Bauunternehmen mit eigener Architektin
+
+## Was bei uns aus einem Haus kommt.
+
+Architektin, Bauingenieure, Bauleiter, Poliere und Maurer arbeiten bei uns unter einem Dach. Das sind die einzelnen Leistungen:
+
+### Architektur und Entwurf
+
+Den Entwurf macht unsere Architektin Anja Engelshove mit ihrem Planungsteam. Skizze, Visualisierung und Grundrisse kommen aus unserem Haus, ein eigenes Architekturbüro brauchen Sie nicht.
+
+### Innenarchitektur und Licht
+
+Innenräume, Einbaumöbel, Bad, Küche und Lichtplanung entwerfen wir zusammen mit dem Haus. So passt innen zu außen.
+
+### Statik und Bauantrag
+
+Ausführungsplanung, Statik und Bauantrag kommen aus unserem Büro. Den Antrag stellen wir für Sie beim Bauamt.
+
+### Rohbau und Maurerarbeiten
+
+Engelshove hat 1994 als Rohbauunternehmen angefangen. Zwei Poliere und ein eigenes Maurerteam bauen Ihren Rohbau massiv, Stein auf Stein.
+
+### Bauleitung
+
+Unsere Bauleiter sind Bauingenieure. Sie koordinieren alle Gewerke, achten auf Termine und Qualität und sind Ihr Ansprechpartner auf der Baustelle.
+
+### Kosten und Vergabe
+
+Wir schreiben jedes Gewerk aus, vergleichen die Angebote im Preisspiegel und vergeben gemeinsam mit Ihnen. Jede Rechnung prüfen wir, bevor Sie zahlen.
 
 So läuft es ab
 
@@ -22,6 +52,37 @@ So läuft es ab
 Entwurf, Planung und Bau kommen bei uns aus einem Haus. Sie haben einen Ansprechpartner, von der Skizze bis zum Einzug.
 
 [Alle 15 Schritte ansehen](https://www.engelshove.de/index.html#aus-einer-hand)
+
+Wo wir bauen
+
+## Im Kreis Steinfurt, im Münsterland und darüber hinaus.
+
+Unser Büro liegt in Neuenkirchen bei Rheine. Von hier aus planen und bauen wir als Bauunternehmen mit eigener Architektin im ganzen Kreis Steinfurt, im Münsterland und darüber hinaus.
+
+### Kreis Steinfurt
+
+Neuenkirchen, Rheine, Wettringen, Ochtrup, Steinfurt, Emsdetten, Greven, Hörstel, Ibbenbüren und Mettingen.
+
+### Münsterland
+
+Münster, Altenberge, Coesfeld, Gronau, Ahaus und Vreden.
+
+### Emsland und Grafschaft Bentheim
+
+Salzbergen, Spelle, Emsbüren und Lingen, Schüttorf, Bad Bentheim und Nordhorn.
+
+### Darüber hinaus
+
+Osnabrück und Hasbergen, Essen, Oberhausen und Düsseldorf, Oldenburg und Hannover.
+
+Mehr zu einzelnen Orten
+
+- [Bauen inRheine](https://www.engelshove.de/bauen-in-rheine.html)
+- [Bauen inEmsdetten](https://www.engelshove.de/bauen-in-emsdetten.html)
+- [Bauen inGreven](https://www.engelshove.de/bauen-in-greven.html)
+- [Bauen inMünster](https://www.engelshove.de/bauen-in-muenster.html)
+- [Bauen inOsnabrück](https://www.engelshove.de/bauen-in-osnabrueck.html)
+- [Bauen anRhein und Ruhr](https://www.engelshove.de/bauen-an-rhein-und-ruhr.html)
 
 Häufige Fragen
 

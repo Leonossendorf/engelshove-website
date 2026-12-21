@@ -192,6 +192,18 @@ Ja, über das Bauportal.NRW. Oberhausen nimmt Bauanträge seit dem 1. September 
 
 Ja. Wir bauen an Rhein und Ruhr, nicht nur in Essen, Oberhausen und Düsseldorf.
 
+### Übernehmen Sie auch Umbau, Sanierung und Anbau an Rhein und Ruhr?
+
+Ja. Umbau, Sanierung und Anbau planen und bauen wir genauso wie Neubauten. Vorher sehen wir uns das Haus vor Ort an und messen es mit einem 3D-Scanner auf.
+
+### Bauen Sie an Rhein und Ruhr massiv und schlüsselfertig?
+
+Ja, massiv: Stein auf Stein, mit eigenen Maurern. Beim Hausbau mit uns ziehen Sie in ein fertiges Haus und haben einen Ansprechpartner. Als Baufirma mit eigener Architektin planen wir, bauen den Rohbau selbst und vergeben alle weiteren Gewerke gemeinsam mit Ihnen.
+
+### Planen Sie an Rhein und Ruhr auch die Innenarchitektur?
+
+Ja. Innenräume, Einbaumöbel, Bad, Küche und Licht entwerfen wir zusammen mit dem Haus. So passt innen zu außen.
+
 ### Was kostet das erste Gespräch?
 
 Nichts. Der erste Termin ist unverbindlich und kostenfrei. Er findet in unserem Büro in Neuenkirchen statt, auf Wunsch auch per Video.

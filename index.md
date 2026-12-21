@@ -1,4 +1,4 @@
-# Engelshove Bau – Architektur und Bauunternehmen in Neuenkirchen bei Rheine
+# Engelshove Bau: Bauunternehmen mit Architektin, Neuenkirchen
 
 > Engelshove Bau GmbH in Neuenkirchen bei Rheine (Kreis Steinfurt) plant und baut Wohnhäuser und Gewerbebauten: eigene Architektinnen, Bauleiter und Maurer.
 
@@ -103,10 +103,10 @@ Architektinnen, Bauingenieure, Bauleiter, Konstrukteure, Poliere, Maurer. Und An
 
 von 5 bei Google. 42 Bewertungen, Stand Oktober 2026.
 
-- [**Wohnhaus** Modern, Landhaus oder Klinker mit Satteldach: Beispiele nach Stil](https://www.engelshove.de/wohnhaus.html)
-- [**Umbau** Modernisierung im Bestand, vom Vorher zum Nachher](https://www.engelshove.de/umbau.html)
-- [**Gewerbebau** Firmensitz, Büro, Praxis, Wohn- und Geschäftshaus](https://www.engelshove.de/gewerbebau.html)
-- [**Garten und Pools** Terrasse, Wasser und Grün, mit dem Haus zusammen geplant](https://www.engelshove.de/garten-und-pools.html)
+- [**Wohnhaus** Haus bauen, massiv und aus einer Hand: Beispiele nach Stil](https://www.engelshove.de/wohnhaus.html)
+- [**Umbau** Umbau, Sanierung und Anbau, vom Vorher zum Nachher](https://www.engelshove.de/umbau.html)
+- [**Gewerbebau** Firmensitz, Büro, Halle, Praxis, Wohn- und Geschäftshaus](https://www.engelshove.de/gewerbebau.html)
+- [**Garten und Pools** Pool, Terrasse und Grün, mit dem Haus zusammen geplant](https://www.engelshove.de/garten-und-pools.html)
 
 Ihr Haus.
 

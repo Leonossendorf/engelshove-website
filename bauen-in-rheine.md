@@ -152,6 +152,14 @@ Mehr als 80, in Rheine und Mesum. Dazu kommen Gewerbebauten wie eine orthopädis
 
 Nichts. Der erste Termin ist unverbindlich und kostenfrei. Wir sprechen über Ihre Wünsche, Ihr Grundstück und Ihr Budget.
 
+### Bauen Sie in Rheine massiv und schlüsselfertig?
+
+Ja, massiv: Stein auf Stein, mit eigenen Maurern. Beim Hausbau mit uns ziehen Sie in ein fertiges Haus und haben einen Ansprechpartner. Als Baufirma mit eigener Architektin planen wir, bauen den Rohbau selbst und vergeben alle weiteren Gewerke gemeinsam mit Ihnen.
+
+### Planen Sie in Rheine auch die Innenarchitektur?
+
+Ja. Innenräume, Einbaumöbel, Bad, Küche und Licht entwerfen wir zusammen mit dem Haus. So passt innen zu außen.
+
 ### Sind Sie Architekt oder Bauunternehmen?
 
 Beides unter einem Dach: Anja Engelshove ist Diplom-Ingenieurin und Architektin, Jochen Engelshove Diplom-Bauingenieur. Zum Team gehören Planerinnen und Planer, Bauleiter und eigene Maurer.

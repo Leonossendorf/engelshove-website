@@ -1,12 +1,12 @@
-# Gewerbebau in Rheine und im Kreis Steinfurt – Engelshove Bau
+# Gewerbebau im Münsterland: Büro, Halle, Praxis – Engelshove
 
-> Firmensitz, Büro, Praxis, Wohn- und Geschäftshaus: Gewerbebau aus einer Hand von Engelshove Bau, Neuenkirchen bei Rheine (Kreis Steinfurt).
+> Gewerbebau im Münsterland: Firmensitz, Büro, Halle, Praxis und Wohn- und Geschäftshaus, geplant und gebaut aus einer Hand. Engelshove Bau, Neuenkirchen.
 
 Quelle: https://www.engelshove.de/gewerbebau.html
 
 Gewerbebau
 
-# Die Optik eines Baus sagt viel über eine Firma.
+# Gewerbebau im Münsterland: Büro, Halle, Praxis: Die Optik eines Baus sagt viel über eine Firma.
 
 Büro, Firmensitz, Praxis, Wohn- und Geschäftshaus: Im Vordergrund stehen die bestmögliche Nutzbarkeit des Gebäudes für den jeweiligen Gewerbebereich und das Erscheinungsbild nach außen. Geplant und gebaut aus einer Hand.
 
@@ -87,6 +87,58 @@ Umbau, Rheine
 Umbau eines Friseursalons in Rheine, mit neuen Bedienplätzen, indirektem Licht und Kosmetikbereich.
 
 [Film bei YouTube](https://www.youtube.com/watch?v=0UCf6fsBvzU)
+
+Gewerbebau aus einer Hand
+
+## Geplant für Ihren Betrieb. Gebaut mit eigenen Leuten.
+
+Entwurf, Statik, Bauantrag und Bauleitung kommen aus unserem Büro, den Rohbau bauen unsere eigenen Maurer. Sie haben einen Ansprechpartner, vom ersten Gespräch bis zur Übergabe.
+
+### Firmensitz und Bürogebäude
+
+Unser eigenes Bürogebäude in Neuenkirchen haben wir selbst geplant und gebaut: zwei versetzte Kuben aus rotbuntem Klinker. In Schüttorf wurde der Firmensitz von Kortmann Beton zu einer Arbeitswelt im Loftstil.
+
+### Praxis und Ärztehaus
+
+In Rheine haben wir eine orthopädische Praxis ausgebaut. In Oer-Erkenschwick entstand ein Wohn- und Geschäftshaus mit Arztpraxen, das Ärztehaus gegenüber haben wir energetisch saniert.
+
+### Halle und Ausstellung
+
+In Hannover steht ein Gewerbebau mit großer Ausstellungshalle von uns. Büro, Ausstellung und Halle planen wir als ein Gebäude, passend zum Betrieb.
+
+### Laden und Umbau im Bestand
+
+Ein Friseursalon in Rheine, Verkaufstheke und Büroetage für einen Baustoffhandel: Auch bestehende Gewerberäume planen und bauen wir um.
+
+Häufige Fragen
+
+## Gewerbebau: häufige Fragen
+
+### Was baut Engelshove für Unternehmen?
+
+Firmensitze und Bürogebäude, Praxen und Ärztehäuser, Wohn- und Geschäftshäuser, Hallen mit Ausstellung, Läden und Arbeitswelten im Bestand. Jedes Gebäude planen wir einzeln für den Betrieb, der darin arbeitet.
+
+### Bauen Sie auch Hallen?
+
+Ja. In Hannover haben wir einen Gewerbebau mit großer Ausstellungshalle gebaut. Büro, Ausstellung und Halle planen wir als ein Gebäude.
+
+### Bekomme ich Planung und Bau aus einer Hand?
+
+Ja. Entwurf, Statik, Bauantrag, Ausschreibung und Bauleitung kommen aus unserem Büro, den Rohbau bauen unsere eigenen Maurer. Sie haben einen Ansprechpartner.
+
+### Bauen Sie auch bestehende Gewerberäume um?
+
+Ja. In Schüttorf haben wir den Firmensitz von Kortmann Beton von Grund auf erneuert, in Rheine eine orthopädische Praxis ausgebaut und einen Friseursalon umgebaut.
+
+[Umbau und Sanierung](https://www.engelshove.de/umbau.html)
+
+### Planen Sie auch Innenräume und Licht?
+
+Ja. Empfang, Arbeitsplätze, Einbaumöbel und Licht planen wir mit. Beim Firmensitz von Kortmann Beton stammt die Lichtplanung von Anja Engelshove.
+
+### Wo bauen Sie Gewerbe?
+
+Im Münsterland und darüber hinaus: zum Beispiel in Neuenkirchen, Rheine, Schüttorf, Oer-Erkenschwick und Hannover.
 
 Ihr Firmensitz.
 
