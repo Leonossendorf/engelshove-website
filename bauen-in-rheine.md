@@ -10,9 +10,9 @@ Bauen in RheineRund 9 Minuten von unserem Büro in Neuenkirchen
 
 Unser Büro liegt in Neuenkirchen, direkt an der Stadtgrenze. In Rheine und Mesum haben wir mehr als 80 Häuser gebaut, dazu eine Praxis und einen Friseursalon. Entwurf, Planung und Bau kommen bei uns aus einer Hand.
 
-[Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)[Projekte in der Nähe](https://www.engelshove.de/neu/bauen-in-rheine.html#projekte)
+[Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)[Projekte in der Nähe](https://www.engelshove.de/bauen-in-rheine.html#projekte)
 
-[Weiterlesen](https://www.engelshove.de/neu/bauen-in-rheine.html#projekte)
+[Weiterlesen](https://www.engelshove.de/bauen-in-rheine.html#projekte)
 
 80+Häuser in Rheine und Mesum
 
@@ -106,7 +106,7 @@ Im ersten Termin hören wir zu, unverbindlich und kostenfrei. Im zweiten zeigen 
 
 **Entwurf**
 
-- [01 Skizze](https://www.engelshove.de/neu/haus-planen-lassen.html)
+- [01 Skizze](https://www.engelshove.de/haus-planen-lassen.html)
 - [02 Visualisierung](https://www.engelshove.de/neu/visualisierung-haus.html)
 - [03 Material](https://www.engelshove.de/neu/bemusterung.html)
 
@@ -162,10 +162,10 @@ Ja. Umbau und Sanierung im Bestand planen und bauen wir genauso wie Neubauten, a
 
 Auch in der Nähe
 
-- [Bauen in**Emsdetten** ](https://www.engelshove.de/neu/bauen-in-emsdetten.html)
+- [Bauen in**Emsdetten** ](https://www.engelshove.de/bauen-in-emsdetten.html)
 - [Bauen in**Greven** ](https://www.engelshove.de/neu/bauen-in-greven.html)
-- [Bauen in**Osnabrück** ](https://www.engelshove.de/neu/bauen-in-osnabrueck.html)
-- [Bauen in**Münster** ](https://www.engelshove.de/neu/bauen-in-muenster.html)
+- [Bauen in**Osnabrück** ](https://www.engelshove.de/bauen-in-osnabrueck.html)
+- [Bauen in**Münster** ](https://www.engelshove.de/bauen-in-muenster.html)
 
 Ihr Haus.
 

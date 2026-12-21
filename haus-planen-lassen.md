@@ -10,11 +10,11 @@ Am Anfang stehen ein Gespräch und eine Skizze. Wir hören zu, schauen uns das G
 
 [Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)
 
-[Weiterlesen](https://www.engelshove.de/neu/haus-planen-lassen.html#mehr)
+[Weiterlesen](https://www.engelshove.de/haus-planen-lassen.html#mehr)
 
 **Entwurf**
 
-- [01 Skizze](https://www.engelshove.de/neu/haus-planen-lassen.html)
+- [01 Skizze](https://www.engelshove.de/haus-planen-lassen.html)
 - [02 Visualisierung](https://www.engelshove.de/neu/visualisierung-haus.html)
 - [03 Material](https://www.engelshove.de/neu/bemusterung.html)
 
