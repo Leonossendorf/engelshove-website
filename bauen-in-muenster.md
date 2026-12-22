@@ -103,26 +103,26 @@ Im ersten Termin hören wir zu, unverbindlich und kostenfrei. Im zweiten zeigen 
 **Entwurf**
 
 - [01 Skizze](https://www.engelshove.de/haus-planen-lassen.html)
-- [02 Visualisierung](https://www.engelshove.de/neu/visualisierung-haus.html)
-- [03 Material](https://www.engelshove.de/neu/bemusterung.html)
+- [02 Visualisierung](https://www.engelshove.de/visualisierung-haus.html)
+- [03 Material](https://www.engelshove.de/bemusterung.html)
 
 **Planen**
 
-- [04 Detailplanung](https://www.engelshove.de/neu/ausfuehrungsplanung-statik.html)
-- [05 Innenarchitektur](https://www.engelshove.de/neu/innenarchitektur.html)
-- [06 Möbel](https://www.engelshove.de/neu/einbaumoebel.html)
-- [07 Lichtkonzept](https://www.engelshove.de/neu/lichtplanung.html)
-- [08 Gartenkonzept](https://www.engelshove.de/neu/gartenplanung.html)
-- [09 Energiekonzept](https://www.engelshove.de/neu/energiekonzept-effizienzhaus.html)
-- [10 Beratung und Förderung](https://www.engelshove.de/neu/foerderung-neubau.html)
-- [11 Bauantrag](https://www.engelshove.de/neu/bauantrag.html)
+- [04 Detailplanung](https://www.engelshove.de/ausfuehrungsplanung-statik.html)
+- [05 Innenarchitektur](https://www.engelshove.de/innenarchitektur.html)
+- [06 Möbel](https://www.engelshove.de/einbaumoebel.html)
+- [07 Lichtkonzept](https://www.engelshove.de/lichtplanung.html)
+- [08 Gartenkonzept](https://www.engelshove.de/gartenplanung.html)
+- [09 Energiekonzept](https://www.engelshove.de/energiekonzept-effizienzhaus.html)
+- [10 Beratung und Förderung](https://www.engelshove.de/foerderung-neubau.html)
+- [11 Bauantrag](https://www.engelshove.de/bauantrag.html)
 
 **Bauen**
 
-- [12 Bauleitung](https://www.engelshove.de/neu/bauleitung.html)
-- [13 Rohbau](https://www.engelshove.de/neu/rohbau.html)
-- [14 Ausführung](https://www.engelshove.de/neu/hausbau-gewerke.html)
-- [15 Handwerk](https://www.engelshove.de/neu/klinkerfassade.html)
+- [12 Bauleitung](https://www.engelshove.de/bauleitung.html)
+- [13 Rohbau](https://www.engelshove.de/rohbau.html)
+- [14 Ausführung](https://www.engelshove.de/hausbau-gewerke.html)
+- [15 Handwerk](https://www.engelshove.de/klinkerfassade.html)
 
 Häufige Fragen
 

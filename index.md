@@ -41,13 +41,19 @@ Vier Projekte aus den letzten Jahren.
 
 ## Alles aus einer Hand.
 
-Vom ersten Strich bis zum letzten Stein. Jeder Schritt bei uns im Haus. Tippen Sie auf einen Schritt.
+Vom ersten Strich bis zum letzten Stein. Jeder Schritt bei uns im Haus. Tippen Sie auf einen Schritt, um mehr zu erfahren.
 
 ### **1** Entwurf
 
+[**Skizze** ](https://www.engelshove.de/haus-planen-lassen.html)[**Visualisierung** ](https://www.engelshove.de/visualisierung-haus.html)[**Material** ](https://www.engelshove.de/bemusterung.html)
+
 ### **2** Planen
 
+[**Detailplanung** ](https://www.engelshove.de/ausfuehrungsplanung-statik.html)[**Innenarchitektur** ](https://www.engelshove.de/innenarchitektur.html)[**Möbel** ](https://www.engelshove.de/einbaumoebel.html)[**Lichtkonzept** ](https://www.engelshove.de/lichtplanung.html)[**Gartenkonzept** ](https://www.engelshove.de/gartenplanung.html)[**Energiekonzept** ](https://www.engelshove.de/energiekonzept-effizienzhaus.html)[**Beratung und Förderung** ](https://www.engelshove.de/foerderung-neubau.html)[**Bauantrag** ](https://www.engelshove.de/bauantrag.html)
+
 ### **3** Bauen
+
+[**Bauleitung** ](https://www.engelshove.de/bauleitung.html)[**Rohbau** ](https://www.engelshove.de/rohbau.html)[**Ausführung** ](https://www.engelshove.de/hausbau-gewerke.html)[**Handwerk** ](https://www.engelshove.de/klinkerfassade.html)
 
 Vorher
 

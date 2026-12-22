@@ -51,7 +51,21 @@ So läuft es ab
 
 Entwurf, Planung und Bau kommen bei uns aus einem Haus. Sie haben einen Ansprechpartner, von der Skizze bis zum Einzug.
 
-[Alle 15 Schritte ansehen](https://www.engelshove.de/index.html#aus-einer-hand)
+- [**01 Skizze** Haus planen lassen: Es beginnt mit einem Strich.](https://www.engelshove.de/haus-planen-lassen.html)
+- [**02 Visualisierung** Visualisierung: Ihr Haus sehen, bevor es steht.](https://www.engelshove.de/visualisierung-haus.html)
+- [**03 Material** Bemusterung: Material, das Sie anfassen können.](https://www.engelshove.de/bemusterung.html)
+- [**04 Detailplanung** Ausführungsplanung und Statik: jedes Maß geklärt.](https://www.engelshove.de/ausfuehrungsplanung-statik.html)
+- [**05 Innenarchitektur** Innenarchitektur: ein Konzept vom Eingang bis zum Bad.](https://www.engelshove.de/innenarchitektur.html)
+- [**06 Möbel** Einbaumöbel nach Maß: Damit alles zusammengehört.](https://www.engelshove.de/einbaumoebel.html)
+- [**07 Lichtkonzept** Lichtplanung: Licht ist Teil des Entwurfs.](https://www.engelshove.de/lichtplanung.html)
+- [**08 Gartenkonzept** Gartenplanung: Haus und Garten in einem Plan.](https://www.engelshove.de/gartenplanung.html)
+- [**09 Energiekonzept** Energiekonzept: Effizienzhaus 40 und Passivhaus.](https://www.engelshove.de/energiekonzept-effizienzhaus.html)
+- [**10 Beratung und Förderung** Förderung für den Neubau: früh klären, richtig beantragen.](https://www.engelshove.de/foerderung-neubau.html)
+- [**11 Bauantrag** Bauantrag: Wir erledigen ihn für Sie.](https://www.engelshove.de/bauantrag.html)
+- [**12 Bauleitung** Bauleitung: dieselben Leute, die geplant haben.](https://www.engelshove.de/bauleitung.html)
+- [**13 Rohbau** Rohbau: Stein auf Stein, mit eigenen Maurern.](https://www.engelshove.de/rohbau.html)
+- [**14 Ausführung** Hausbau-Gewerke: vergeben, koordinieren, übergeben.](https://www.engelshove.de/hausbau-gewerke.html)
+- [**15 Handwerk** Klinkerfassade und Handwerk: Es zeigt sich im Detail.](https://www.engelshove.de/klinkerfassade.html)
 
 Wo wir bauen
 
