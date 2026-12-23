@@ -8,7 +8,7 @@ Bauen in MünsterRund 45 Minuten von unserem Büro in Neuenkirchen
 
 # Architektin und Bauunternehmen für Münster: Ihr Haus in Münster. Mit Klinker, wie er ins Münsterland gehört.
 
-In Münster und Umgebung haben wir 25 Häuser geplant und gebaut, vom umgebauten Hühnerstall bis zum Effizienzhaus 40. Entwurf, Planung, eigene Maurer und Bauleitung kommen bei uns aus einer Hand.
+In Münster und Umgebung haben wir 25 Häuser geplant und gebaut, vom Haus mit gläsernem Giebel bis zum umgebauten Hühnerstall. Entwurf, Planung, eigene Maurer und Bauleitung kommen bei uns aus einer Hand.
 
 [Bauvorhaben anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)[Projekte in der Nähe](https://www.engelshove.de/bauen-in-muenster.html#projekte)
 
@@ -23,6 +23,14 @@ In Münster und Umgebung haben wir 25 Häuser geplant und gebaut, vom umgebauten
 Projekte
 
 ## Gebaut in Münster und im Münsterland.
+
+EinfamilienhausMünster
+
+### Ein Giebel aus Glas
+
+Ein Einfamilienhaus in Münster mit steilem Satteldach. Zum Garten ist der Giebel über drei Ebenen verglast, vom Wohnraum bis zum Arbeitsplatz in der Spitze. Rotbunter Langformat-Klinker läuft über die Dachkante, dunkle Fassadentafeln fassen Terrasse und Küche. Die Solarmodule sind in die Dachfläche eingelassen, im Souterrain liegt der Fitnessraum an einem eigenen Lichthof.
+
+[Zum Projekt](https://www.engelshove.de/projekt-muenstergiebel.html)
 
 Umbaunahe Münster
 
@@ -40,7 +48,7 @@ Ein Haus für eine Patchwork-Familie am Rand eines Neubaugebiets, 215 Quadratmet
 
 [Bericht im Cube Magazin](https://www.cube-magazin.de/artikel/massgeschneidertes-zuhause/)
 
-Die übrigen Häuser in Münster und Umgebung sind bewohnt, deshalb zeigen wir sie hier nicht. Fotos daraus zeigen wir Ihnen gern im persönlichen Gespräch. [Termin anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)
+Die übrigen Häuser in Münster und Umgebung zeigen wir mit Rücksicht auf die Bewohner hier nicht. Fotos daraus zeigen wir Ihnen gern im persönlichen Gespräch. [Termin anfragen](https://www.engelshove.de/kontakt.html?thema=bauvorhaben)
 
 Warum Engelshove
 

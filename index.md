@@ -31,11 +31,11 @@ Alles aus einer Hand, seit 1994 in Neuenkirchen.
 
 Projekte, geplant und gebaut.
 
-[**Neues Leben am Hang** Bergisches Land](https://www.engelshove.de/projekt-bergisch.html)[**Unter Reet** Ammerland](https://www.engelshove.de/projekt-ammerland.html)[**Klassiker am Wasser** ](https://www.engelshove.de/projekt-klinker.html)[**Offen zum Garten** Rheine](https://www.engelshove.de/projekt-rheine.html)
+[**Ein Giebel aus Glas** Münster](https://www.engelshove.de/projekt-muenstergiebel.html)[**Neues Leben am Hang** Bergisches Land](https://www.engelshove.de/projekt-bergisch.html)[**Unter Reet** Ammerland](https://www.engelshove.de/projekt-ammerland.html)[**Klassiker am Wasser** ](https://www.engelshove.de/projekt-klinker.html)[**Offen zum Garten** Rheine](https://www.engelshove.de/projekt-rheine.html)
 
 ## Neue Häuser.
 
-Vier Projekte aus den letzten Jahren.
+Fünf Projekte aus den letzten Jahren.
 
 [Alle Bilder](https://www.engelshove.de/galerie.html)
 

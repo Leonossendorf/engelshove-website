@@ -30,7 +30,7 @@ Greven
 
 Münster
 
-[25Häuser in Münster und Umgebung**Bauen in Münster** ](https://www.engelshove.de/bauen-in-muenster.html)[**Landrefugium im Münsterland** Umbau · MünsterlandAus einem ehemaligen Hühnerstall wurde ein Wohnhaus.](https://www.engelshove.de/projekte.html#p-muenster)
+[25Häuser in Münster und Umgebung**Bauen in Münster** ](https://www.engelshove.de/bauen-in-muenster.html)[**Ein Giebel aus Glas** EinfamilienhausEin steiles Dach, darunter ein Giebel ganz aus Glas.](https://www.engelshove.de/projekt-muenstergiebel.html)[**Landrefugium im Münsterland** Umbau · MünsterlandAus einem ehemaligen Hühnerstall wurde ein Wohnhaus.](https://www.engelshove.de/projekte.html#p-muenster)
 
 Osnabrück
 
@@ -121,6 +121,18 @@ Für diese Orte zeigen wir auf einer eigenen Seite, was wir dort gebaut haben un
 Alle Projekte
 
 ## Nach Art sortiert.
+
+[
+
+EinfamilienhausMünster
+
+### Ein Giebel aus Glas
+
+Ein steiles Dach, darunter ein Giebel ganz aus Glas.
+
+](https://www.engelshove.de/projekt-muenstergiebel.html)
+
+[Zum Projekt](https://www.engelshove.de/projekt-muenstergiebel.html)[Mehr aus Münster](https://www.engelshove.de/bauen-in-muenster.html)
 
 [
 
