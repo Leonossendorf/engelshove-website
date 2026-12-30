@@ -82,6 +82,8 @@ Emsdetten ist selbst Bauaufsicht. Anträge gehen digital über das Bauportal.NRW
 
 Quelle: [Stadt Emsdetten: Bauantrag](https://www.emsdetten.de/optigov-views/?ansicht=dienstleistung&eintrag=667)
 
+[Alle Baugebiete in Emsdetten](https://www.engelshove.de/grundstuecke-rheine-emsdetten.html#emsdetten)
+
 So arbeiten wir
 
 ## Vom ersten Strich bis zum Einzug.

@@ -138,3 +138,16 @@
 .op-nb b{display:block;margin-top:6px;font-family:var(--schrift-gross);font-stretch:125%;font-weight:250;font-size:clamp(24px,2.6vw,38px)}
 .op-nb a:hover b{color:var(--licht)}
 @media (max-width:860px){.op-p{grid-template-columns:1fr}.op-um .op-gross{order:0}.op-presse li{grid-template-columns:1fr}.op-presse .op-pl{grid-column:1}.op-warum ul,.op-l{grid-template-columns:1fr}.op-nb ul{grid-template-columns:1fr 1fr}}
+
+/* Grundstücks-Seite, 30.12.2026 */
+.gs-ort{padding-bottom:0}.gs-l>div{scroll-margin-top:calc(var(--kopfhoehe) + 24px);border-top:1px solid var(--haar);padding-top:22px}
+.gs-l h3{font-family:var(--schrift-gross);font-stretch:125%;font-weight:300;font-size:clamp(24px,2.2vw,34px);line-height:1.15;overflow-wrap:break-word;hyphens:auto}
+.gs-l p:not(.ls-q){font-size:17px;line-height:1.6}
+.gs-stand{margin-top:26px;color:var(--hell-sacht);font-size:15px}
+.gs-tab{width:100%;margin-top:clamp(22px,3vw,40px);border-collapse:collapse;font-variant-numeric:tabular-nums}
+.gs-tab th,.gs-tab td{padding:18px 12px 18px 0;border-bottom:1px solid var(--haar);text-align:left;vertical-align:baseline}
+.gs-tab thead th{color:var(--hell-sacht);font-size:14px;font-weight:500}
+.gs-tab tbody th{font-family:var(--schrift-gross);font-stretch:125%;font-weight:300;font-size:clamp(18px,2.2vw,32px)}
+.gs-tab td{font-family:var(--schrift-gross);font-stretch:125%;font-weight:200;font-size:clamp(20px,3vw,46px);color:var(--licht);white-space:nowrap}
+.gs-achten .ls-q{margin-top:8px}.gs-achten .ls-q a{color:inherit}
+@media (max-width:860px){.gs-hero .ls-h-bild img{object-position:84% 50%}.gs-tab th,.gs-tab td{padding-right:8px}.gs-tab tbody th{font-size:16px}}
